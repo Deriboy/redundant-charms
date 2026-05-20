@@ -1,0 +1,1142 @@
+Punishing Draw,2,Speed Sharpening,1,Foray,1,0,0,0,1,0,0
+Load Shells,1,Flayer,1,,0,2,1,0,0,0,0
+Power Prolonger,2,Item Prolonger,2,Poison Resistance,2,1,1,0,0,0,0
+Water Attack,2,Load Shells,1,Resentment,1,3,0,0,0,0,0
+Bludgeoner,1,Stamina Surge,1,Blight Resistance,1,2,1,0,0,0,0
+Slugger,1,Flinch Free,3,,0,3,0,0,0,0,0
+Poison Attack,2,Earplugs,1,Poison Resistance,2,1,0,0,0,0,0
+Slugger,1,Evade Window,2,Peak Performance,1,2,0,0,0,0,0
+Critical Element,1,Stamina Surge,1,Bombardier,2,2,0,0,0,0,0
+Critical Draw,1,Bleeding Resistance,3,,0,2,1,0,0,0,0
+Speed Sharpening,1,Counterstrike,1,Partbreaker,1,2,1,0,0,0,0
+Slugger,3,Paralysis Resistance,2,Recovery Speed,1,1,1,0,0,0,0
+Critical Boost,1,Protective Polish,1,Bludgeoner,1,1,0,0,0,0,0
+Airborne,1,Blight Resistance,1,Constitution,3,1,0,0,0,0,0
+Ice Attack,2,Blight Resistance,2,,0,1,1,0,0,0,0
+Fire Attack,1,Tremor Resistance,3,,0,1,1,0,0,0,0
+Rapid Morph,1,Maximum Might,2,,0,2,1,0,0,0,0
+Protective Polish,1,Mushroomancer,1,Maximum Might,1,2,0,0,0,0,0
+Critical Draw,1,Convert Element,1,,0,1,1,0,0,0,0
+Guard,2,Mushroomancer,1,Constitution,3,2,1,0,0,0,0
+Critical Eye,1,Stamina Surge,1,Coalescence,1,3,0,0,0,0,0
+Focus,1,Dragon Resistance,3,,0,1,1,0,0,0,0
+Guard Up,1,Ballistics,1,Thunder Resistance,3,2,1,0,0,0,0
+Speed Sharpening,2,Evade Extender,1,Iron Skin,2,1,0,0,0,0,0
+Ice Attack,1,Critical Eye,1,Fire Resistance,3,2,1,0,0,0,0
+Offensive Guard,1,Windproof,3,,0,1,1,0,0,0,0
+Ice Attack,2,Latent Power,1,,0,1,0,0,0,0,0
+Water Attack,1,Item Prolonger,2,Hunger Resistance,2,1,1,0,0,0,0
+Thunder Attack,1,Resentment,1,Stench Resistance,2,3,0,0,0,0,0
+Guard Up,3,Evade Window,2,Quick Sheathe,1,0,0,0,1,0,0
+Handicraft,3,Bind Resistance,2,Bleeding Resistance,1,0,0,0,1,0,0
+Mind's Eye,1,Divine Blessing,2,Geologist,2,1,1,0,0,0,0
+Poison Attack,2,Handicraft,1,Mushroomancer,1,3,0,0,0,0,0
+Load Shells,1,Mushroomancer,1,Marathon Runner,2,2,1,0,0,0,0
+Stamina Thief,1,Stamina Surge,1,Geologist,2,2,1,0,0,0,0
+Razor Sharp,1,Botanist,4,,0,2,0,0,0,0,0
+Opening Shot,2,Peak Performance,1,Aquatic/Oilsilt Mobility,2,2,0,0,0,0,0
+Critical Eye,1,Partbreaker,2,,0,2,1,0,0,0,0
+Critical Draw,1,Maximum Might,1,Coalescence,1,1,1,0,0,0,0
+Protective Polish,2,Ballistics,1,Razor Sharp,1,2,0,0,0,0,0
+Poison Attack,1,Coalescence,2,,0,1,1,0,0,0,0
+Rapid Morph,1,Bleeding Resistance,2,Paralysis Resistance,2,1,1,0,0,0,0
+Focus,3,Blight Resistance,1,Antivirus,1,1,1,0,0,0,0
+Poison Functionality,1,Earplugs,1,Sleep Resistance,2,2,0,0,0,0,0
+Horn Maestro,2,Agitator,1,,0,2,0,0,0,0,0
+Mind's Eye,1,Peak Performance,1,Fire Resistance,2,2,1,0,0,0,0
+Opening Shot,1,Botanist,4,,0,1,1,0,0,0,0
+Charge Master,1,Blight Resistance,1,Survival Expert,2,1,1,0,0,0,0
+Water Attack,1,Maximum Might,1,Windproof,2,2,1,0,0,0,0
+Handicraft,1,Water Resistance,3,,0,2,0,0,0,0,0
+Tetrad Shot,1,Maximum Might,1,Mushroomancer,1,3,0,0,0,0,0
+Stamina Thief,1,Free Meal,3,,0,1,1,0,0,0,0
+Critical Eye,2,Adaptability,2,Divine Blessing,2,2,0,0,0,0,0
+Handicraft,3,Thunder Resistance,3,,0,1,1,0,0,0,0
+Attack Boost,2,Evade Extender,2,,0,2,1,0,0,0,0
+Critical Eye,1,Intimidator,3,,0,2,0,0,0,0,0
+Water Attack,1,Ambush,2,,0,3,0,0,0,0,0
+Fire Attack,1,Evade Window,2,Resentment,1,1,1,0,0,0,0
+Ice Attack,2,Punishing Draw,1,Guard Up,1,1,0,0,0,0,0
+Rapid Morph,1,Ambush,2,,0,1,1,0,0,0,0
+Special Ammo Boost,2,Recovery Up,2,Paralysis Resistance,2,2,0,0,0,0,0
+Paralysis Attack,1,Stench Resistance,2,Geologist,2,1,1,0,0,0,0
+Dragon Attack,2,Blight Resistance,1,Peak Performance,1,2,1,0,0,0,0
+Razor Sharp,1,Tetrad Shot,1,Burst,1,2,0,0,0,0,0
+Fire Attack,2,Dragon Attack,1,Weakness Exploit,1,1,0,0,0,0,0
+Mind's Eye,1,Earplugs,1,Evade Window,2,2,1,0,0,0,0
+Paralysis Attack,1,Counterstrike,1,Divine Blessing,2,2,0,0,0,0,0
+Artillery,2,Bludgeoner,1,Convert Element,1,2,0,0,0,0,0
+Stamina Thief,3,Heroics,2,Wide-Range,2,1,1,0,0,0,0
+Dragon Attack,1,Artillery,1,Foray,1,1,1,0,0,0,0
+Punishing Draw,1,Bind Resistance,2,Paralysis Resistance,2,2,1,0,0,0,0
+Razor Sharp,1,Coalescence,2,,0,2,1,0,0,0,0
+Attack Boost,1,Water Attack,1,Agitator,1,1,0,0,0,0,0
+Focus,1,Fire Attack,1,Agitator,1,2,1,0,0,0,0
+Water Attack,2,Adrenaline Rush,1,,0,2,0,0,0,0,0
+Offensive Guard,1,Wide-Range,3,Blast Resistance,2,2,1,0,0,0,0
+Special Ammo Boost,1,Latent Power,1,,0,1,1,0,0,0,0
+Water Attack,1,Stench Resistance,2,Marathon Runner,2,2,1,0,0,0,0
+Critical Status,1,Coalescence,1,Heroics,2,3,0,0,0,0,0
+Focus,1,Blight Resistance,2,,0,1,1,0,0,0,0
+Focus,3,Elemental Absorption,1,,0,1,1,0,0,0,0
+Critical Status,2,Stamina Surge,2,,0,1,1,0,0,0,0
+Water Attack,1,Convert Element,1,,0,1,1,0,0,0,0
+Tetrad Shot,3,Burst,1,,0,2,0,0,0,0,0
+Paralysis Attack,3,Weakness Exploit,1,,0,0,0,0,1,0,0
+Power Prolonger,1,Stamina Surge,2,,0,3,0,0,0,0,0
+Poison Attack,2,Tool Specialist,2,Coalescence,1,1,1,0,0,0,0
+Slugger,3,Bind Resistance,3,,0,2,0,0,0,0,0
+Tetrad Shot,3,Heroics,2,Iron Skin,1,1,0,0,0,0,0
+Charge Master,3,Evade Extender,1,Wide-Range,2,1,0,0,0,0,0
+Opening Shot,1,Constitution,3,Flinch Free,2,2,0,0,0,0,0
+Attack Boost,2,Partbreaker,1,Maximum Might,1,2,1,0,0,0,0
+Ice Attack,1,Resentment,1,Partbreaker,1,2,0,0,0,0,0
+Critical Eye,1,Bombardier,3,,0,3,0,0,0,0,0
+Critical Status,1,Recovery Speed,2,Speed Eating,2,2,0,0,0,0,0
+Poison Attack,1,Free Meal,3,,0,3,0,0,0,0,0
+Critical Eye,2,Maximum Might,2,,0,1,0,0,0,0,0
+Ballistics,1,Geologist,2,Bleeding Resistance,2,1,1,0,0,0,0
+Sleep Attack,1,Resentment,1,Flinch Free,2,2,1,0,0,0,0
+Protective Polish,1,Blight Resistance,1,Hunger Resistance,2,1,1,0,0,0,0
+Rapid Morph,1,Stamina Surge,1,Peak Performance,1,2,1,0,0,0,0
+Fire Attack,1,Evade Extender,1,Stamina Surge,1,1,1,0,0,0,0
+Sleep Attack,2,Tool Specialist,2,Windproof,2,1,1,0,0,0,0
+Tetrad Shot,1,Foray,1,,0,2,1,0,0,0,0
+Punishing Draw,3,Paralysis Resistance,2,Aquatic/Oilsilt Mobility,1,1,0,0,0,0,0
+Load Shells,1,Earplugs,1,Peak Performance,1,1,1,0,0,0,0
+Critical Draw,1,Defense Boost,3,Stench Resistance,2,3,0,0,0,0,0
+Punishing Draw,1,Razor Sharp,1,Agitator,1,1,1,0,0,0,0
+Slugger,1,Heroics,2,Geologist,2,2,0,0,0,0,0
+Critical Element,2,Ambush,2,,0,1,1,0,0,0,0
+Sleep Attack,1,Partbreaker,2,,0,1,1,0,0,0,0
+Critical Element,1,Wide-Range,3,Recovery Up,2,1,1,0,0,0,0
+Paralysis Attack,1,Constitution,4,,0,2,0,0,0,0,0
+Stamina Thief,1,Blight Resistance,2,,0,3,0,0,0,0,0
+Critical Element,1,Survival Expert,2,Bind Resistance,2,2,1,0,0,0,0
+Opening Shot,1,Evade Extender,1,Maximum Might,1,1,1,0,0,0,0
+Protective Polish,2,Foray,1,,0,1,0,0,0,0,0
+Artillery,1,Tool Specialist,2,Antivirus,2,2,0,0,0,0,0
+Exhaust Functionality,1,Critical Eye,1,Elemental Absorption,1,2,0,0,0,0,0
+Water Attack,1,Ballistics,1,Weakness Exploit,1,1,1,0,0,0,0
+Slugger,1,Adaptability,2,Water Resistance,2,1,1,0,0,0,0
+Tetrad Shot,3,Flayer,1,,0,1,1,0,0,0,0
+Blast Functionality,1,Evade Extender,1,Counterstrike,1,2,1,0,0,0,0
+Opening Shot,2,Ballistics,1,Flayer,1,1,0,0,0,0,0
+Fire Attack,1,Flinch Free,3,,0,1,1,0,0,0,0
+Opening Shot,1,Peak Performance,2,,0,3,0,0,0,0,0
+Bludgeoner,1,Survival Expert,2,Adaptability,2,2,0,0,0,0,0
+Fire Attack,2,Special Ammo Boost,1,Maximum Might,1,2,0,0,0,0,0
+Load Shells,2,Maximum Might,1,Heroics,2,1,1,0,0,0,0
+Bludgeoner,2,Guard Up,1,Quick Sheathe,3,0,0,0,1,0,0
+Sleep Attack,2,Critical Element,1,Ice Resistance,3,1,1,0,1,0,0
+Water Attack,2,Peak Performance,1,Counterstrike,1,2,0,0,0,0,0
+Mind's Eye,1,Heroics,2,Quick Sheathe,2,3,0,0,0,0,0
+Razor Sharp,1,Wide-Range,4,,0,3,0,0,0,0,0
+Guard,2,Fire Attack,1,Foray,1,1,1,0,0,0,0
+Piercing Shots,1,Intimidator,3,,0,1,1,0,0,0,0
+Handicraft,1,Earplugs,2,,0,2,1,0,0,0,0
+Slugger,1,Resentment,1,Fire Resistance,2,3,0,0,0,0,0
+Critical Element,1,Earplugs,2,,0,2,0,0,0,0,0
+Offensive Guard,2,Tremor Resistance,2,Flinch Free,2,2,0,0,0,0,0
+Focus,2,Charge Master,1,Weakness Exploit,1,1,1,0,1,0,0
+Dragon Attack,1,Resentment,1,Stun Resistance,2,3,0,0,0,0,0
+Airborne,1,Bleeding Resistance,2,Antivirus,2,2,0,0,0,0,0
+Opening Shot,1,Stamina Surge,2,,0,2,0,0,0,0,0
+Critical Eye,1,Peak Performance,2,,0,2,0,0,0,0,0
+Focus,1,Maximum Might,2,,0,2,1,0,0,0,0
+Slugger,1,Resentment,1,Geologist,2,2,0,0,0,0,0
+Punishing Draw,2,Stench Resistance,2,Intimidator,2,2,0,0,0,0,0
+Charge Master,2,Load Shells,1,Elemental Absorption,1,1,0,0,0,0,0
+Load Shells,1,Offensive Guard,1,Burst,1,1,0,0,0,0,0
+Dragon Attack,1,Blight Resistance,2,,0,2,1,0,0,0,0
+Artillery,1,Partbreaker,2,,0,2,1,0,0,0,0
+Paralysis Attack,1,Evade Window,2,Bombardier,2,2,0,0,0,0,0
+Water Attack,1,Aquatic/Oilsilt Mobility,2,Iron Skin,2,2,1,0,0,0,0
+Punishing Draw,1,Mushroomancer,1,Blight Resistance,1,1,1,0,0,0,0
+Razor Sharp,1,Focus,1,Burst,1,1,1,0,0,0,0
+Sleep Attack,1,Wide-Range,4,,0,2,0,0,0,0,0
+Bludgeoner,2,Heroics,2,Divine Blessing,2,1,0,0,0,0,0
+Offensive Guard,1,Agitator,1,,0,2,1,0,0,0,0
+Horn Maestro,1,Convert Element,1,,0,1,1,0,0,0,0
+Poison Attack,1,Recovery Speed,2,Tremor Resistance,2,2,1,0,0,0,0
+Dragon Attack,1,Counterstrike,1,Tool Specialist,2,1,1,0,0,0,0
+Blast Attack,2,Evade Extender,2,,0,2,1,0,0,0,0
+Load Shells,2,Evade Window,2,Water Resistance,2,1,0,0,0,0,0
+Ballistics,2,Stun Resistance,2,Speed Eating,2,1,1,0,0,0,0
+Critical Eye,1,Sleep Attack,1,Latent Power,1,2,0,0,0,0,0
+Special Ammo Boost,1,Mushroomancer,2,,0,2,1,0,0,0,0
+Stamina Thief,2,Item Prolonger,2,Windproof,2,2,1,0,0,0,0
+Focus,2,Earplugs,2,,0,1,0,0,0,0,0
+Rapid Morph,1,Thunder Resistance,3,,0,3,0,0,0,0,0
+Thunder Attack,1,Blast Resistance,3,,0,2,1,0,0,0,0
+Mind's Eye,1,Geologist,2,Botanist,3,2,1,0,0,0,0
+Guard,1,Botanist,4,,0,1,1,0,0,0,0
+Guard,1,Blight Resistance,1,Ambush,1,3,0,0,0,0,0
+Offensive Guard,1,Maximum Might,1,Earplugs,1,3,0,0,0,0,0
+Ice Attack,1,Survival Expert,2,Poison Resistance,2,1,1,0,0,0,0
+Protective Polish,1,Heroics,2,Coalescence,1,1,1,0,0,0,0
+Critical Draw,1,Power Prolonger,1,Bombardier,3,1,1,0,0,0,0
+Sleep Attack,1,Evade Extender,1,Maximum Might,1,3,0,0,0,0,0
+Critical Draw,1,Earplugs,1,Recovery Up,2,2,1,0,0,0,0
+Opening Shot,1,Weakness Exploit,1,,0,2,1,0,0,0,0
+Rapid Fire Up,1,Bind Resistance,3,,0,2,0,0,0,0,0
+Ice Attack,2,Critical Element,1,Tool Specialist,2,1,0,0,1,0,0
+Guard,3,Latent Power,1,,0,0,0,0,1,0,0
+Guard,1,Hunger Resistance,3,,0,2,0,0,0,0,0
+Poison Attack,2,Handicraft,1,Divine Blessing,3,2,0,0,0,0,0
+Water Attack,1,Agitator,1,,0,3,0,0,0,0,0
+Razor Sharp,1,Speed Eating,2,Intimidator,2,2,1,0,0,0,0
+Critical Draw,1,Attack Boost,1,Poison Resistance,3,2,0,0,0,0,0
+Guard,2,Thunder Attack,1,Counterstrike,1,2,0,0,0,0,0
+Critical Element,1,Load Shells,1,Weakness Exploit,1,2,0,0,0,0,0
+Horn Maestro,1,Stamina Surge,2,,0,2,0,0,0,0,0
+Critical Eye,2,Tetrad Shot,1,Burst,1,1,0,0,0,0,0
+Load Shells,1,Peak Performance,2,,0,2,0,0,0,0,0
+Critical Element,2,Latent Power,1,,0,2,1,0,0,0,0
+Ice Attack,2,Focus,1,Charge Master,1,1,1,0,0,0,0
+Guard Up,1,Earplugs,2,,0,2,0,0,0,0,0
+Horn Maestro,1,Punishing Draw,1,Speed Eating,3,1,0,0,0,0,0
+Guard,1,Horn Maestro,1,Hunger Resistance,3,1,0,0,0,0,0
+Mind's Eye,1,Maximum Might,2,,0,3,0,0,0,0,0
+Speed Sharpening,2,Bombardier,2,Recovery Up,2,1,1,0,0,0,0
+Poison Duration Up,1,Tetrad Shot,1,Earplugs,1,3,0,0,0,0,0
+Poison Attack,1,Paralysis Attack,1,Foray,1,2,0,0,0,0,0
+Opening Shot,1,Counterstrike,2,,0,3,0,0,0,0,0
+Master's Touch,1,Coalescence,1,Recovery Speed,1,1,0,0,1,0,0
+Punishing Draw,2,Intimidator,2,Thunder Resistance,2,1,1,0,0,0,0
+Poison Attack,2,Recovery Up,2,Dragon Resistance,2,2,0,0,0,0,0
+Power Prolonger,1,Blight Resistance,1,Marathon Runner,2,3,0,0,0,0,0
+Critical Eye,2,Mushroomancer,2,,0,2,0,0,0,0,0
+Protective Polish,1,Earplugs,1,Paralysis Resistance,2,3,0,0,0,0,0
+Rapid Morph,1,Maximum Might,1,Coalescence,1,2,1,0,0,0,0
+Handicraft,1,Stamina Surge,1,Fire Resistance,2,2,1,0,0,0,0
+Speed Sharpening,1,Ambush,1,Evade Extender,1,2,1,0,0,0,0
+Razor Sharp,1,Earplugs,2,,0,1,1,0,0,0,0
+Mind's Eye,1,Windproof,3,,0,3,0,0,0,0,0
+Ice Attack,1,Load Shells,1,Fire Resistance,3,1,1,0,0,0,0
+Poison Attack,1,Speed Sharpening,1,Blast Resistance,3,2,1,0,0,0,0
+Critical Status,2,Flayer,1,,0,1,0,0,0,0,0
+Rapid Morph,3,Divine Blessing,3,,0,1,0,0,0,0,0
+Ballistics,1,Tetrad Shot,1,Tremor Resistance,3,1,1,0,0,0,0
+Power Prolonger,1,Item Prolonger,3,,0,2,1,0,0,0,0
+Slugger,1,Artillery,1,Stun Resistance,3,2,0,0,0,0,0
+Guard,1,Evade Window,2,Heroics,2,1,1,0,0,0,0
+Critical Element,1,Water Resistance,2,Stun Resistance,2,2,1,0,0,0,0
+Guard,1,Charge Master,1,Flayer,1,1,1,0,0,0,0
+Opening Shot,1,Intimidator,2,Tremor Resistance,2,2,1,0,0,0,0
+Artillery,1,Sleep Resistance,3,,0,2,1,0,0,0,0
+Dragon Attack,1,Poison Resistance,2,Botanist,3,1,1,0,0,0,0
+Opening Shot,1,Free Meal,3,,0,2,1,0,0,0,0
+Protective Polish,1,Tool Specialist,3,,0,3,0,0,0,0,0
+Fire Attack,2,Critical Status,1,Burst,1,2,0,0,0,0,0
+Load Shells,1,Ambush,1,Fire Resistance,2,1,1,0,0,0,0
+Slugger,2,Evade Extender,1,Tool Specialist,2,1,0,0,0,0,0
+Paralysis Attack,2,Mushroomancer,1,Recovery Up,2,2,1,0,0,0,0
+Slugger,1,Blight Resistance,2,,0,2,0,0,0,0,0
+Special Ammo Boost,1,Antivirus,3,,0,2,1,0,0,0,0
+Paralysis Attack,1,Resentment,2,,0,1,1,0,0,0,0
+Artillery,1,Item Prolonger,2,Aquatic/Oilsilt Mobility,2,2,1,0,0,0,0
+Paralysis Attack,1,Bludgeoner,1,Burst,1,2,1,0,0,0,0
+Handicraft,2,Agitator,1,,0,2,0,0,0,0,0
+Razor Sharp,1,Dragon Resistance,3,,0,1,1,0,0,0,0
+Rapid Morph,1,Counterstrike,1,Divine Blessing,2,2,1,0,0,0,0
+Thunder Attack,1,Recovery Speed,2,Geologist,2,1,1,0,0,0,0
+Ballistics,1,Ambush,1,Water Resistance,2,2,1,0,0,0,0
+Sleep Attack,3,Weakness Exploit,1,,0,2,0,0,0,0,0
+Handicraft,1,Peak Performance,2,,0,2,1,0,0,0,0
+Fire Attack,1,Ice Resistance,3,,0,2,1,0,0,0,0
+Blast Attack,1,Mushroomancer,1,Heroics,2,2,1,0,0,0,0
+Slugger,2,Poison Attack,1,Maximum Might,1,3,0,0,0,0,0
+Thunder Attack,1,Defense Boost,4,,0,2,0,0,0,0,0
+Stamina Thief,3,Item Prolonger,3,,0,1,1,0,0,0,0
+Slugger,1,Iron Skin,2,Ice Resistance,2,2,0,0,0,0,0
+Guard Up,1,Focus,1,Hunger Resistance,3,1,1,0,0,0,0
+Mind's Eye,1,Tremor Resistance,2,Recovery Up,2,2,1,0,0,0,0
+Opening Shot,1,Convert Element,1,,0,3,0,0,0,0,0
+Tetrad Shot,2,Evade Extender,1,Recovery Speed,2,2,1,0,0,0,0
+Poison Attack,1,Defense Boost,3,Wide-Range,3,3,0,0,0,0,0
+Mind's Eye,3,Bombardier,2,Defense Boost,2,2,0,0,0,0,0
+Punishing Draw,2,Maximum Might,1,Quick Sheathe,2,2,0,0,0,0,0
+Ballistics,1,Coalescence,1,Heroics,2,2,0,0,0,0,0
+Blast Functionality,1,Resentment,1,Tool Specialist,2,1,1,0,0,0,0
+Thunder Attack,1,Aquatic/Oilsilt Mobility,2,Bleeding Resistance,2,1,1,0,0,0,0
+Thunder Attack,2,Resentment,1,Evade Window,2,1,0,0,0,0,0
+Focus,1,Elemental Absorption,1,,0,2,1,0,0,0,0
+Charge Master,1,Antivirus,3,,0,3,0,0,0,0,0
+Attack Boost,2,Agitator,1,,0,1,1,0,0,0,0
+Poison Duration Up,1,Poison Resistance,2,Paralysis Resistance,2,2,1,0,0,0,0
+Offensive Guard,2,Evade Window,2,Peak Performance,1,2,1,0,0,0,0
+Stamina Thief,1,Dragon Resistance,3,,0,2,0,0,0,0,0
+Dragon Attack,1,Heroics,2,Antivirus,2,3,0,0,0,0,0
+Dragon Attack,1,Free Meal,3,,0,2,0,0,0,0,0
+Slugger,1,Evade Window,2,Stamina Surge,1,1,1,0,0,0,0
+Critical Draw,1,Critical Element,1,Flayer,1,1,0,0,0,0,0
+Slugger,2,Quick Sheathe,2,Recovery Up,2,2,1,0,0,0,0
+Bludgeoner,1,Peak Performance,1,Sleep Resistance,2,2,0,0,0,0,0
+Critical Element,3,Free Meal,3,,0,1,1,0,0,0,0
+Protective Polish,1,Defense Boost,3,Marathon Runner,2,2,0,0,0,0,0
+Load Shells,1,Botanist,3,Bind Resistance,2,3,0,0,0,0,0
+Critical Status,2,Defense Boost,3,Thunder Resistance,2,1,1,0,0,0,0
+Dragon Attack,1,Coalescence,2,,0,3,0,0,0,0,0
+Rapid Morph,1,Weakness Exploit,1,,0,3,0,0,0,0,0
+Bludgeoner,2,Blight Resistance,2,,0,1,0,0,0,0,0
+Attack Boost,1,Peak Performance,1,Tool Specialist,2,2,0,0,0,0,0
+Paralysis Attack,1,Critical Element,1,Defense Boost,4,1,0,0,0,0,0
+Critical Draw,3,Burst,1,,0,2,0,0,0,0,0
+Load Shells,2,Poison Attack,1,Marathon Runner,3,0,0,0,1,0,0
+Critical Eye,1,Evade Window,2,Tremor Resistance,2,2,1,0,0,0,0
+Blast Attack,1,Quick Sheathe,3,,0,3,0,0,0,0,0
+Poison Functionality,1,Resentment,1,Blight Resistance,1,2,1,0,0,0,0
+Speed Sharpening,1,Fire Resistance,3,,0,2,1,0,0,0,0
+Protective Polish,2,Counterstrike,1,Wide-Range,3,2,1,0,0,0,0
+Rapid Morph,2,Maximum Might,1,Tool Specialist,2,1,1,0,0,0,0
+Offensive Guard,2,Convert Element,1,,0,1,1,0,0,0,0
+Paralysis Attack,1,Blight Resistance,2,,0,2,0,0,0,0,0
+Piercing Shots,1,Agitator,1,,0,0,0,0,1,0,0
+Mind's Eye,1,Bleeding Resistance,2,Stench Resistance,2,2,0,0,0,0,0
+Stamina Thief,1,Special Ammo Boost,1,Foray,1,2,1,0,0,0,0
+Tetrad Shot,1,Flayer,1,,0,2,1,0,0,0,0
+Fire Attack,1,Evade Extender,2,,0,1,1,0,0,0,0
+Stamina Thief,2,Slugger,1,Wide-Range,4,2,0,0,0,0,0
+Focus,2,Critical Element,1,Foray,1,2,0,0,0,0,0
+Bludgeoner,1,Thunder Resistance,2,Intimidator,2,2,0,0,0,0,0
+Critical Draw,2,Partbreaker,1,Survival Expert,2,2,0,0,0,0,0
+Blast Attack,2,Ambush,1,Paralysis Resistance,2,1,1,0,0,0,0
+Dragon Attack,3,Wide-Range,4,,0,1,1,0,0,0,0
+Fire Attack,1,Survival Expert,2,Ice Resistance,2,2,1,0,0,0,0
+Opening Shot,1,Marathon Runner,3,,0,3,0,0,0,0,0
+Attack Boost,1,Adrenaline Rush,1,,0,1,1,0,0,0,0
+Critical Element,1,Ambush,1,Water Resistance,2,1,1,0,0,0,0
+Poison Attack,2,Peak Performance,1,Hunger Resistance,2,2,0,0,0,0,0
+Tetrad Shot,2,Peak Performance,1,Evade Extender,1,1,1,0,0,0,0
+Thunder Attack,2,Foray,1,,0,1,0,0,0,0,0
+Stamina Thief,3,Wide-Range,4,,0,1,1,0,0,0,0
+Guard Up,1,Partbreaker,2,,0,2,0,0,0,0,0
+Artillery,2,Water Attack,1,Water Resistance,3,1,0,0,0,0,0
+Water Attack,1,Earplugs,1,Recovery Up,2,3,0,0,0,0,0
+Artillery,2,Heroics,2,Resentment,1,1,0,0,0,0,0
+Guard Up,1,Free Meal,2,Antivirus,2,2,1,0,0,0,0
+Charge Master,1,Evade Extender,1,Stamina Surge,1,3,0,0,0,0,0
+Ice Attack,1,Evade Extender,1,Marathon Runner,2,3,0,0,0,0,0
+Paralysis Attack,2,Power Prolonger,1,Latent Power,1,0,0,0,1,0,0
+Protective Polish,1,Elemental Absorption,1,,0,2,0,0,0,0,0
+Horn Maestro,1,Ice Attack,1,Sleep Resistance,3,2,0,0,0,0,0
+Poison Attack,1,Mushroomancer,2,,0,2,1,0,0,0,0
+Artillery,1,Earplugs,1,Divine Blessing,2,2,1,0,0,0,0
+Poison Duration Up,1,Heroics,3,,0,1,0,0,0,0,0
+Blast Attack,1,Free Meal,3,,0,2,1,0,0,0,0
+Attack Boost,1,Coalescence,2,,0,1,1,0,0,0,0
+Critical Status,1,Load Shells,1,Flayer,1,1,1,0,0,0,0
+Critical Eye,1,Agitator,1,,0,1,1,0,0,0,0
+Attack Boost,1,Heroics,2,Bind Resistance,2,2,0,0,0,0,0
+Ice Attack,1,Counterstrike,1,Blight Resistance,1,2,1,0,0,0,0
+Attack Boost,1,Earplugs,1,Hunger Resistance,2,2,1,0,0,0,0
+Slugger,3,Elemental Absorption,1,,0,1,0,0,0,0,0
+Critical Eye,1,Maximum Might,2,,0,1,1,0,0,0,0
+Charge Up,1,Coalescence,1,Botanist,3,2,1,0,0,0,0
+Thunder Attack,1,Rapid Morph,1,Adrenaline Rush,1,2,0,0,0,0,0
+Artillery,1,Stamina Surge,2,,0,3,0,0,0,0,0
+Artillery,1,Convert Element,1,,0,1,1,0,0,0,0
+Dragon Attack,1,Peak Performance,1,Bind Resistance,2,3,0,0,0,0,0
+Artillery,1,Item Prolonger,2,Quick Sheathe,2,2,1,0,0,0,0
+Critical Draw,2,Coalescence,1,Dragon Resistance,2,2,1,0,0,0,0
+Horn Maestro,1,Botanist,4,,0,2,0,0,0,0,0
+Guard Up,1,Evade Extender,1,Stamina Surge,1,1,1,0,0,0,0
+Power Prolonger,1,Latent Power,1,,0,1,1,0,0,0,0
+Para Functionality,1,Adrenaline Rush,1,,0,1,0,0,0,0,0
+Paralysis Attack,2,Offensive Guard,1,Adrenaline Rush,1,1,0,0,0,0,0
+Charge Master,1,Critical Status,1,Poison Resistance,3,2,1,0,0,0,0
+Poison Functionality,1,Load Shells,1,Elemental Absorption,1,0,0,0,1,0,0
+Critical Draw,1,Tool Specialist,2,Mushroomancer,1,2,0,0,0,0,0
+Special Ammo Boost,2,Blight Resistance,1,Iron Skin,2,2,0,0,0,0,0
+Focus,2,Adrenaline Rush,1,,0,2,1,0,0,0,0
+Tetrad Shot,2,Water Attack,1,Load Shells,1,1,0,0,0,0,0
+Critical Element,3,Thunder Resistance,2,Tremor Resistance,1,1,0,0,0,0,0
+Fire Attack,1,Critical Eye,1,Agitator,1,2,0,0,0,0,0
+Thunder Attack,1,Burst,1,,0,2,0,0,0,0,0
+Ice Attack,2,Rapid Morph,1,Partbreaker,1,0,0,0,1,0,0
+Guard Up,3,Hunger Resistance,3,,0,1,0,0,0,0,0
+Ice Attack,3,Ice Resistance,3,,0,2,0,0,0,0,0
+Bludgeoner,3,Foray,1,,0,1,0,0,0,0,0
+Stamina Thief,1,Recovery Up,2,Fire Resistance,2,3,0,0,0,0,0
+Special Ammo Boost,1,Item Prolonger,2,Aquatic/Oilsilt Mobility,2,2,1,0,0,0,0
+Attack Boost,1,Fire Resistance,3,,0,2,1,0,0,0,0
+Guard Up,1,Water Resistance,2,Divine Blessing,2,3,0,0,0,0,0
+Special Ammo Boost,1,Windproof,2,Divine Blessing,2,1,1,0,0,0,0
+Guard Up,1,Stun Resistance,2,Intimidator,2,1,1,0,0,0,0
+Charge Master,1,Counterstrike,1,Stamina Surge,1,1,1,0,0,0,0
+Horn Maestro,1,Latent Power,1,,0,2,0,0,0,0,0
+Blast Attack,1,Blast Resistance,2,Item Prolonger,2,2,1,0,0,0,0
+Sleep Attack,1,Stamina Surge,1,Geologist,2,3,0,0,0,0,0
+Critical Status,1,Artillery,1,Agitator,1,1,1,0,0,0,0
+Guard,1,Antivirus,2,Flinch Free,2,2,1,0,0,0,0
+Charge Master,2,Dragon Resistance,2,Recovery Speed,2,2,0,0,0,0,0
+Punishing Draw,1,Botanist,3,Stench Resistance,2,1,1,0,0,0,0
+Razor Sharp,2,Coalescence,2,,0,2,0,0,0,0,0
+Artillery,1,Maximum Might,2,,0,2,1,0,0,0,0
+Power Prolonger,1,Thunder Attack,1,Adrenaline Rush,1,1,0,0,0,0,0
+Focus,1,Windproof,3,,0,3,0,0,0,0,0
+Critical Draw,2,Elemental Absorption,1,,0,2,0,0,0,0,0
+Razor Sharp,1,Poison Attack,1,Bind Resistance,3,2,0,0,0,0,0
+Critical Draw,1,Blight Resistance,1,Maximum Might,1,3,0,0,0,0,0
+Fire Attack,1,Paralysis Attack,1,Marathon Runner,3,1,0,0,0,0,0
+Critical Eye,1,Blight Resistance,1,Partbreaker,1,1,1,0,0,0,0
+Focus,2,Flayer,1,,0,1,0,0,0,0,0
+Punishing Draw,1,Earplugs,2,,0,1,1,0,0,0,0
+Charge Up,1,Evade Extender,1,Counterstrike,1,2,1,0,0,0,0
+Charge Master,2,Resentment,2,,0,2,1,0,0,0,0
+Power Prolonger,1,Resentment,1,Stench Resistance,2,2,0,0,0,0,0
+Poison Attack,1,Sleep Attack,1,Hunger Resistance,3,2,1,0,0,0,0
+Opening Shot,1,Evade Window,3,,0,1,1,0,0,0,0
+Guard,1,Water Resistance,3,,0,2,1,0,0,0,0
+Special Ammo Boost,1,Bleeding Resistance,3,,0,2,0,0,0,0,0
+Special Ammo Boost,1,Elemental Absorption,1,,0,3,0,0,0,0,0
+Load Shells,1,Peak Performance,2,,0,1,1,0,0,0,0
+Guard,2,Blight Resistance,1,Paralysis Resistance,2,2,0,0,0,0,0
+Blast Attack,2,Hunger Resistance,2,Windproof,2,1,0,0,0,0,0
+Fire Attack,1,Windproof,2,Bombardier,2,3,0,0,0,0,0
+Attack Boost,1,Heroics,2,Earplugs,1,2,0,0,0,0,0
+Guard Up,1,Opening Shot,1,Elemental Absorption,1,1,1,0,0,0,0
+Offensive Guard,1,Guard Up,1,Blast Resistance,3,2,0,0,0,0,0
+Critical Eye,1,Poison Attack,1,Speed Eating,3,1,1,0,0,0,0
+Critical Draw,1,Partbreaker,2,,0,2,0,0,0,0,0
+Protective Polish,2,Ambush,1,Peak Performance,1,2,1,0,0,0,0
+Speed Sharpening,1,Earplugs,2,,0,2,1,0,0,0,0
+Offensive Guard,1,Tool Specialist,2,Evade Window,2,3,0,0,0,0,0
+Rapid Morph,3,Thunder Resistance,3,,0,1,0,0,1,0,0
+Stamina Thief,1,Flinch Free,3,,0,2,0,0,0,0,0
+Ballistics,2,Adrenaline Rush,1,,0,1,1,0,0,0,0
+Thunder Attack,1,Peak Performance,2,,0,2,0,0,0,0,0
+Load Shells,1,Ice Resistance,2,Iron Skin,2,2,1,0,0,0,0
+Attack Boost,2,Mind's Eye,1,Flayer,1,1,0,0,0,0,0
+Critical Element,1,Resentment,1,Tool Specialist,2,1,1,0,0,0,0
+Bludgeoner,2,Stamina Surge,1,Iron Skin,2,1,0,0,0,0,0
+Mind's Eye,1,Tremor Resistance,2,Hunger Resistance,2,2,0,0,0,0,0
+Critical Status,1,Blight Resistance,1,Counterstrike,1,3,0,0,0,0,0
+Special Ammo Boost,1,Coalescence,1,Tool Specialist,2,3,0,0,0,0,0
+Dragon Attack,1,Critical Eye,1,Blast Resistance,3,1,1,0,0,0,0
+Horn Maestro,1,Burst,1,,0,2,1,0,0,0,0
+Artillery,1,Recovery Speed,3,,0,1,1,0,0,0,0
+Ballistics,1,Blast Attack,1,Adrenaline Rush,1,1,1,0,0,0,0
+Fire Attack,2,Peak Performance,1,Mushroomancer,1,1,0,0,0,0,0
+Water Attack,1,Divine Blessing,3,,0,2,0,0,0,0,0
+Critical Draw,1,Elemental Absorption,1,,0,1,1,0,0,0,0
+Punishing Draw,1,Counterstrike,1,Recovery Speed,2,1,1,0,0,0,0
+Fire Attack,1,Blast Resistance,3,,0,3,0,0,0,0,0
+Guard,2,Poison Resistance,2,Stench Resistance,2,2,1,0,0,0,0
+Bludgeoner,1,Evade Extender,2,,0,2,1,0,0,0,0
+Focus,1,Paralysis Resistance,3,,0,3,0,0,0,0,0
+Poison Attack,1,Foray,1,,0,3,0,0,0,0,0
+Bludgeoner,2,Agitator,1,,0,2,0,0,0,0,0
+Charge Master,1,Water Resistance,3,,0,3,0,0,0,0,0
+Protective Polish,1,Evade Window,3,,0,2,1,0,0,0,0
+Critical Status,1,Hunger Resistance,3,,0,1,1,0,0,0,0
+Ballistics,3,Blast Resistance,3,,0,1,0,0,0,0,0
+Razor Sharp,2,Convert Element,1,,0,1,0,0,0,0,0
+Poison Attack,1,Adrenaline Rush,1,,0,1,1,0,0,0,0
+Critical Status,1,Tool Specialist,2,Ambush,1,2,1,0,0,0,0
+Guard Up,3,Elemental Absorption,1,,0,1,0,0,0,0,0
+Blast Attack,1,Coalescence,2,,0,1,1,0,0,0,0
+Speed Sharpening,1,Counterstrike,1,Coalescence,1,1,1,0,0,0,0
+Rapid Morph,3,Marathon Runner,2,Quick Sheathe,1,1,0,0,0,0,0
+Rapid Morph,1,Resentment,2,,0,2,1,0,0,0,0
+Guard,2,Mushroomancer,2,,0,2,0,0,0,0,0
+Ballistics,2,Resentment,1,Peak Performance,1,1,1,0,0,0,0
+Focus,1,Maximum Might,1,Iron Skin,2,1,1,0,0,0,0
+Special Ammo Boost,1,Thunder Attack,1,Antivirus,3,2,0,0,0,0,0
+Thunder Attack,1,Protective Polish,1,Paralysis Resistance,3,1,0,0,0,0,0
+Special Ammo Boost,1,Adrenaline Rush,1,,0,2,1,0,0,0,0
+Ice Attack,1,Earplugs,2,,0,2,0,0,0,0,0
+Dragon Attack,1,Flayer,1,,0,1,1,0,0,0,0
+Ballistics,1,Convert Element,1,,0,2,0,0,0,0,0
+Charge Master,1,Evade Window,3,,0,2,1,0,0,0,0
+Attack Boost,2,Convert Element,1,,0,1,1,0,0,0,0
+Blast Attack,1,Peak Performance,1,Blast Resistance,2,2,1,0,0,0,0
+Charge Master,1,Water Attack,1,Latent Power,1,2,1,0,0,0,0
+Guard Up,1,Ambush,1,Tremor Resistance,2,2,1,0,0,0,0
+Guard Up,1,Adrenaline Rush,1,,0,2,1,0,0,0,0
+Speed Sharpening,2,Weakness Exploit,1,,0,1,0,0,0,0,0
+Ice Attack,2,Weakness Exploit,1,,0,1,1,0,0,0,0
+Power Prolonger,1,Constitution,4,,0,1,1,0,0,0,0
+Bludgeoner,1,Resentment,1,Marathon Runner,2,1,1,0,0,0,0
+Tetrad Shot,3,Latent Power,1,,0,1,1,0,0,0,0
+Poison Attack,1,Ambush,2,,0,3,0,0,0,0,0
+Critical Eye,1,Stench Resistance,2,Recovery Up,2,1,1,0,0,0,0
+Charge Master,1,Evade Extender,2,,0,2,1,0,0,0,0
+Guard,1,Divine Blessing,2,Blast Resistance,2,2,0,0,0,0,0
+Paralysis Attack,1,Adrenaline Rush,1,,0,1,1,0,0,0,0
+Protective Polish,1,Coalescence,1,Bombardier,2,2,0,0,0,0,0
+Charge Master,1,Counterstrike,2,,0,2,0,0,0,0,0
+Charge Master,1,Mind's Eye,1,Adrenaline Rush,1,1,0,0,0,0,0
+Blast Functionality,1,Partbreaker,1,Peak Performance,1,2,0,0,0,0,0
+Guard Up,1,Water Attack,1,Hunger Resistance,3,2,1,0,0,0,0
+Ballistics,1,Mushroomancer,1,Sleep Resistance,2,1,1,0,0,0,0
+Speed Sharpening,1,Evade Window,2,Item Prolonger,2,1,1,0,0,0,0
+Rapid Morph,2,Evade Window,2,Defense Boost,3,1,1,0,0,0,0
+Mind's Eye,1,Agitator,1,,0,1,1,0,0,0,0
+Focus,2,Fire Attack,1,Stun Resistance,3,1,0,0,0,0,0
+Paralysis Attack,2,Dragon Resistance,2,Bind Resistance,2,2,0,0,0,0,0
+Special Ammo Boost,2,Mushroomancer,1,Blight Resistance,1,1,0,0,0,0,0
+Sleep Attack,1,Speed Eating,2,Marathon Runner,2,2,1,0,0,0,0
+Load Shells,2,Thunder Attack,1,Foray,1,1,0,0,0,0,0
+Focus,1,Peak Performance,1,Ambush,1,1,1,0,0,0,0
+Poison Attack,1,Mushroomancer,1,Poison Resistance,2,1,1,0,0,0,0
+Load Shells,1,Burst,1,,0,3,0,0,0,0,0
+Ice Attack,1,Wide-Range,4,,0,2,0,0,0,0,0
+Horn Maestro,2,Stamina Surge,2,,0,1,1,0,0,0,0
+Critical Draw,3,Antivirus,3,,0,1,0,0,0,0,0
+Slugger,1,Antivirus,3,,0,3,0,0,0,0,0
+Fire Attack,1,Partbreaker,1,Bombardier,2,2,0,0,0,0,0
+Razor Sharp,2,Earplugs,1,Fire Resistance,2,1,0,0,0,0,0
+Bludgeoner,1,Ambush,1,Constitution,3,2,0,0,0,0,0
+Tetrad Shot,2,Horn Maestro,1,Foray,1,1,1,0,0,0,0
+Special Ammo Boost,1,Earplugs,1,Thunder Resistance,2,1,1,0,0,0,0
+Dragon Attack,1,Evade Window,2,Partbreaker,1,2,1,0,0,0,0
+Opening Shot,1,Evade Extender,1,Counterstrike,1,2,0,0,0,0,0
+Blast Functionality,1,Partbreaker,2,,0,1,0,0,0,0,0
+Punishing Draw,1,Constitution,4,,0,2,1,0,0,0,0
+Power Prolonger,2,Critical Draw,1,Intimidator,3,1,1,0,0,0,0
+Paralysis Attack,1,Mushroomancer,2,,0,1,1,0,0,0,0
+Ice Attack,1,Poison Attack,1,Latent Power,1,2,1,0,0,0,0
+Poison Attack,2,Partbreaker,1,Ice Resistance,2,1,1,0,0,0,0
+Rapid Morph,1,Iron Skin,3,,0,1,1,0,0,0,0
+Airborne,1,Stamina Surge,2,,0,1,1,0,0,0,0
+Slugger,2,Survival Expert,2,Adaptability,2,1,1,0,0,0,0
+Handicraft,2,Stamina Thief,1,Punishing Draw,1,1,1,0,0,0,0
+Poison Attack,1,Wide-Range,4,,0,1,1,0,0,0,0
+Guard Up,2,Maximum Might,1,Windproof,2,2,1,0,0,0,0
+Poison Attack,1,Thunder Resistance,3,,0,2,0,0,0,0,0
+Special Ammo Boost,1,Evade Window,2,Adaptability,2,3,0,0,0,0,0
+Ice Attack,1,Tool Specialist,2,Maximum Might,1,2,0,0,0,0,0
+Thunder Attack,1,Partbreaker,2,,0,3,0,0,0,0,0
+Opening Shot,1,Geologist,2,Botanist,3,2,0,0,0,0,0
+Attack Boost,1,Constitution,4,,0,2,0,0,0,0,0
+Blast Attack,1,Rapid Morph,1,Bombardier,3,1,0,0,0,0,0
+Sleep Attack,1,Elemental Absorption,1,,0,2,1,0,0,0,0
+Razor Sharp,1,Evade Window,3,,0,2,1,0,0,0,0
+Special Ammo Boost,1,Resentment,1,Wide-Range,3,2,1,0,0,0,0
+Guard,2,Stamina Thief,1,Maximum Might,1,1,1,0,1,0,0
+Fire Attack,1,Ice Resistance,2,Speed Eating,2,1,1,0,0,0,0
+Razor Sharp,3,Agitator,1,,0,1,1,0,0,0,0
+Load Shells,1,Marathon Runner,2,Adaptability,2,2,1,0,0,0,0
+Focus,1,Stamina Surge,1,Peak Performance,1,2,0,0,0,0,0
+Critical Element,2,Evade Extender,1,Evade Window,2,2,0,0,0,0,0
+Thunder Attack,1,Weakness Exploit,1,,0,3,0,0,0,0,0
+Critical Element,1,Evade Extender,1,Mushroomancer,1,1,1,0,0,0,0
+Razor Sharp,1,Maximum Might,2,,0,2,1,0,0,0,0
+Stamina Thief,1,Partbreaker,1,Recovery Speed,2,2,1,0,0,0,0
+Handicraft,2,Evade Window,3,,0,2,1,0,0,0,0
+Poison Duration Up,1,Ice Resistance,2,Free Meal,2,1,1,0,0,0,0
+Dragon Attack,1,Divine Blessing,3,,0,1,1,0,0,0,0
+Stamina Thief,1,Counterstrike,1,Tremor Resistance,2,1,1,0,0,0,0
+Focus,1,Defense Boost,3,Constitution,3,2,1,0,0,0,0
+Charge Master,1,Flinch Free,2,Botanist,3,1,1,0,0,0,0
+Charge Master,1,Bleeding Resistance,2,Sleep Resistance,2,3,0,0,0,0,0
+Rapid Morph,1,Peak Performance,1,Evade Extender,1,1,1,0,0,0,0
+Opening Shot,1,Evade Extender,2,,0,2,1,0,0,0,0
+Focus,1,Poison Resistance,3,,0,2,1,0,0,0,0
+Rapid Morph,1,Convert Element,1,,0,1,1,0,0,0,0
+Sleep Attack,2,Protective Polish,1,Stamina Surge,1,2,0,0,0,0,0
+Stamina Thief,2,Latent Power,1,,0,2,1,0,0,0,0
+Poison Attack,1,Divine Blessing,2,Aquatic/Oilsilt Mobility,2,1,1,0,0,0,0
+Razor Sharp,2,Maximum Might,1,Survival Expert,2,2,1,0,0,0,0
+Water Attack,3,Adaptability,2,Marathon Runner,1,1,0,0,0,0,0
+Critical Eye,1,Tremor Resistance,2,Botanist,3,2,1,0,0,0,0
+Guard,1,Adrenaline Rush,1,,0,2,0,0,0,0,0
+Sleep Attack,2,Speed Sharpening,1,Item Prolonger,3,1,0,0,0,0,0
+Critical Status,2,Bind Resistance,2,Paralysis Resistance,2,2,0,0,0,0,0
+Dragon Attack,1,Coalescence,1,Heroics,2,2,0,0,0,0,0
+Sleep Attack,2,Tool Specialist,3,,0,1,1,0,0,0,0
+Stamina Thief,1,Evade Window,2,Resentment,1,2,0,0,0,0,0
+Paralysis Attack,1,Ice Resistance,3,,0,2,1,0,0,0,0
+Tetrad Shot,1,Constitution,3,Water Resistance,2,2,1,0,0,0,0
+Critical Eye,3,Flinch Free,3,,0,1,0,0,0,0,0
+Paralysis Attack,1,Evade Window,3,,0,3,0,0,0,0,0
+Bludgeoner,3,Coalescence,1,Botanist,2,1,0,0,1,0,0
+Dragon Attack,1,Stamina Surge,1,Mushroomancer,1,2,0,0,0,0,0
+Mind's Eye,2,Wide-Range,3,Recovery Up,2,2,1,0,0,0,0
+Special Ammo Boost,1,Mushroomancer,1,Peak Performance,1,2,0,0,0,0,0
+Critical Element,1,Agitator,1,,0,1,1,0,0,0,0
+Rapid Morph,1,Flayer,1,,0,2,0,0,0,0,0
+Load Shells,1,Peak Performance,1,Heroics,2,2,1,0,0,0,0
+Critical Element,2,Handicraft,1,Weakness Exploit,1,1,0,0,1,0,0
+Ballistics,1,Stamina Surge,1,Flinch Free,2,2,1,0,0,0,0
+Razor Sharp,1,Elemental Absorption,1,,0,1,1,0,0,0,0
+Punishing Draw,1,Speed Eating,3,,0,2,1,0,0,0,0
+Attack Boost,1,Counterstrike,2,,0,2,0,0,0,0,0
+Critical Draw,3,Latent Power,1,,0,1,1,0,0,0,0
+Mind's Eye,1,Fire Attack,1,Burst,1,1,0,0,0,0,0
+Mind's Eye,1,Ambush,1,Evade Window,2,2,1,0,0,0,0
+Razor Sharp,3,Tool Specialist,2,Item Prolonger,1,0,0,0,1,0,0
+Speed Sharpening,1,Peak Performance,2,,0,1,1,0,0,0,0
+Power Prolonger,2,Focus,1,Heroics,2,1,1,0,0,0,0
+Focus,2,Peak Performance,2,,0,1,0,0,0,0,0
+Spread/Power Shots,1,Windproof,3,,0,1,0,0,0,0,0
+Thunder Attack,1,Windproof,2,Bind Resistance,2,2,0,0,0,0,0
+Water Attack,1,Recovery Up,3,,0,2,1,0,0,0,0
+Water Attack,2,Handicraft,1,Ballistics,1,1,1,0,0,0,0
+Charge Master,1,Intimidator,2,Sleep Resistance,2,2,1,0,0,0,0
+Critical Element,1,Earplugs,1,Fire Resistance,2,2,1,0,0,0,0
+Thunder Attack,1,Maximum Might,1,Blast Resistance,2,2,1,0,0,0,0
+Offensive Guard,1,Partbreaker,1,Bind Resistance,2,2,1,0,0,0,0
+Guard,1,Earplugs,1,Blight Resistance,1,1,1,0,0,0,0
+Fire Attack,1,Tool Specialist,2,Poison Resistance,2,2,0,0,0,0,0
+Sleep Attack,1,Maximum Might,1,Thunder Resistance,2,3,0,0,0,0,0
+Handicraft,1,Earplugs,1,Resentment,1,3,0,0,0,0,0
+Poison Functionality,1,Foray,1,,0,2,1,0,0,0,0
+Critical Draw,3,Peak Performance,1,Sleep Resistance,1,1,1,0,0,0,0
+Punishing Draw,1,Partbreaker,2,,0,1,1,0,0,0,0
+Sleep Attack,2,Latent Power,1,,0,1,1,0,0,0,0
+Opening Shot,3,Foray,1,,0,1,0,0,0,0,0
+Stamina Thief,3,Burst,1,,0,2,0,0,0,0,0
+Mind's Eye,2,Convert Element,1,,0,1,0,0,0,0,0
+Guard,1,Peak Performance,2,,0,2,1,0,0,0,0
+Master's Touch,1,Weakness Exploit,1,,0,2,0,0,0,0,0
+Attack Boost,1,Maximum Might,1,Flinch Free,2,2,0,0,0,0,0
+Razor Sharp,2,Tetrad Shot,1,Thunder Attack,1,2,0,0,0,0,0
+Special Ammo Boost,1,Evade Extender,2,,0,3,0,0,0,0,0
+Slugger,2,Foray,1,,0,2,1,0,0,0,0
+Paralysis Attack,3,Partbreaker,1,Water Resistance,1,1,0,0,0,0,0
+Guard,1,Evade Window,2,Mushroomancer,1,2,1,0,0,0,0
+Bludgeoner,1,Bind Resistance,2,Defense Boost,3,1,1,0,0,0,0
+Guard Up,2,Speed Sharpening,1,Bleeding Resistance,3,1,0,0,0,0,0
+Dragon Attack,2,Coalescence,1,Mushroomancer,1,2,0,0,0,0,0
+Airborne,1,Focus,1,Flayer,1,1,1,0,0,0,0
+Horn Maestro,1,Handicraft,1,Elemental Absorption,1,1,1,0,0,0,0
+Offensive Guard,1,Mushroomancer,2,,0,3,0,0,0,0,0
+Thunder Attack,1,Sleep Resistance,2,Flinch Free,2,1,1,0,0,0,0
+Poison Attack,1,Divine Blessing,3,,0,3,0,0,0,0,0
+Charge Master,1,Latent Power,1,,0,2,1,0,0,0,0
+Guard Up,1,Latent Power,1,,0,3,0,0,0,0,0
+Ballistics,1,Tool Specialist,3,,0,3,0,0,0,0,0
+Speed Sharpening,1,Evade Extender,1,Dragon Resistance,2,1,1,0,0,0,0
+Water Attack,1,Ambush,2,,0,2,1,0,0,0,0
+Mind's Eye,1,Flayer,1,,0,1,1,0,0,0,0
+Horn Maestro,2,Coalescence,1,Evade Extender,1,1,0,0,0,0,0
+Ballistics,1,Stamina Surge,2,,0,1,1,0,0,0,0
+Focus,2,Maximum Might,1,Partbreaker,1,1,0,0,0,0,0
+Guard Up,1,Maximum Might,2,,0,2,1,0,0,0,0
+Handicraft,1,Partbreaker,2,,0,3,0,0,0,0,0
+Ice Attack,3,Hunger Resistance,2,Marathon Runner,1,1,0,0,0,0,0
+Special Ammo Boost,1,Counterstrike,2,,0,2,0,0,0,0,0
+Thunder Attack,1,Tremor Resistance,2,Ice Resistance,2,1,1,0,0,0,0
+Poison Functionality,1,Ambush,1,Evade Window,2,1,0,0,0,0,0
+Critical Element,1,Guard,1,Blast Resistance,3,2,1,0,0,0,0
+Offensive Guard,1,Fire Resistance,3,,0,2,0,0,0,0,0
+Tetrad Shot,3,Bleeding Resistance,3,,0,2,0,0,0,0,0
+Razor Sharp,1,Divine Blessing,3,,0,2,1,0,0,0,0
+Opening Shot,1,Divine Blessing,3,,0,1,1,0,0,0,0
+Paralysis Attack,1,Maximum Might,1,Bombardier,2,2,1,0,0,0,0
+Ice Attack,1,Peak Performance,1,Tool Specialist,2,2,1,0,0,0,0
+Critical Status,1,Ambush,1,Botanist,3,1,1,0,0,0,0
+Critical Draw,1,Critical Eye,1,Paralysis Resistance,3,2,1,0,0,0,0
+Paralysis Attack,2,Blast Attack,1,Razor Sharp,1,0,0,0,1,0,0
+Artillery,1,Thunder Resistance,3,,0,2,0,0,0,0,0
+Special Ammo Boost,1,Resentment,2,,0,3,0,0,0,0,0
+Speed Sharpening,2,Burst,1,,0,1,1,0,0,0,0
+Charge Master,1,Partbreaker,2,,0,1,1,0,0,0,0
+Critical Draw,1,Quick Sheathe,3,,0,2,1,0,0,0,0
+Artillery,1,Tremor Resistance,3,,0,2,1,0,0,0,0
+Load Shells,2,Speed Sharpening,1,Latent Power,1,1,0,0,1,0,0
+Load Shells,1,Stamina Surge,1,Constitution,3,1,1,0,0,0,0
+Guard Up,1,Flinch Free,2,Intimidator,2,2,0,0,0,0,0
+Protective Polish,2,Partbreaker,1,Stun Resistance,2,2,1,0,0,0,0
+Critical Status,1,Evade Window,2,Blast Resistance,2,1,1,0,0,0,0
+Ballistics,1,Foray,1,,0,2,1,0,0,0,0
+Critical Eye,2,Speed Sharpening,1,Stamina Thief,1,1,1,0,0,0,0
+Blast Functionality,1,Bludgeoner,1,Latent Power,1,1,0,0,0,0,0
+Charge Up,1,Evade Window,2,Wide-Range,3,1,1,0,0,0,0
+Rapid Morph,1,Opening Shot,1,Thunder Resistance,3,1,1,0,0,0,0
+Tetrad Shot,1,Heroics,3,,0,2,0,0,0,0,0
+Razor Sharp,2,Heroics,3,,0,1,1,0,0,0,0
+Razor Sharp,2,Poison Attack,1,Speed Sharpening,1,1,0,0,1,0,0
+Mind's Eye,2,Peak Performance,1,Counterstrike,1,2,1,0,0,0,0
+Critical Status,1,Partbreaker,1,Stamina Surge,1,2,0,0,0,0,0
+Load Shells,1,Evade Window,3,,0,2,1,0,0,0,0
+Rapid Morph,3,Water Resistance,3,,0,0,0,0,1,0,0
+Horn Maestro,2,Slugger,1,Foray,1,0,0,0,1,0,0
+Airborne,1,Ambush,2,,0,1,0,0,0,0,0
+Artillery,1,Evade Window,3,,0,1,1,0,0,0,0
+Protective Polish,3,Recovery Speed,2,Thunder Resistance,1,1,1,0,0,0,0
+Ice Attack,1,Bleeding Resistance,2,Recovery Speed,2,3,0,0,0,0,0
+Poison Functionality,1,Critical Draw,1,Windproof,3,1,0,0,0,0,0
+Charge Master,1,Bleeding Resistance,2,Stun Resistance,2,3,0,0,0,0,0
+Load Shells,2,Mushroomancer,2,,0,2,1,0,0,0,0
+Fire Attack,2,Evade Extender,1,Item Prolonger,2,1,1,0,0,0,0
+Stamina Thief,2,Mushroomancer,1,Blast Resistance,2,2,1,0,0,0,0
+Razor Sharp,1,Counterstrike,2,,0,2,1,0,0,0,0
+Speed Sharpening,1,Divine Blessing,2,Quick Sheathe,2,2,0,0,0,0,0
+Tetrad Shot,3,Constitution,3,Marathon Runner,1,1,1,0,0,0,0
+Critical Draw,3,Blight Resistance,1,Constitution,2,1,0,0,0,0,0
+Sleep Attack,3,Earplugs,1,Item Prolonger,1,2,0,0,0,0,0
+Tetrad Shot,1,Tremor Resistance,2,Intimidator,2,2,1,0,0,0,0
+Punishing Draw,3,Foray,1,,0,1,0,0,0,0,0
+Focus,2,Dragon Resistance,2,Geologist,2,1,1,0,0,0,0
+Dragon Attack,3,Flayer,1,,0,1,0,0,0,0,0
+Tetrad Shot,1,Partbreaker,2,,0,2,1,0,0,0,0
+Critical Eye,1,Thunder Resistance,2,Windproof,2,2,1,0,0,0,0
+Protective Polish,1,Geologist,3,,0,3,0,0,0,0,0
+Guard Up,1,Elemental Absorption,1,,0,2,1,0,0,0,0
+Mind's Eye,1,Fire Attack,1,Windproof,3,2,1,0,0,0,0
+Rapid Morph,1,Ambush,1,Blast Resistance,2,2,0,0,0,0,0
+Sleep Attack,1,Counterstrike,1,Botanist,3,3,0,0,0,0,0
+Offensive Guard,1,Speed Sharpening,1,Latent Power,1,2,1,0,0,0,0
+Load Shells,1,Tremor Resistance,3,,0,2,0,0,0,0,0
+Guard Up,1,Counterstrike,1,Blast Resistance,2,2,0,0,0,0,0
+Bludgeoner,1,Convert Element,1,,0,1,1,0,0,0,0
+Sleep Attack,1,Flayer,1,,0,3,0,0,0,0,0
+Power Prolonger,3,Flinch Free,3,,0,1,0,0,0,0,0
+Razor Sharp,1,Partbreaker,2,,0,2,1,0,0,0,0
+Mind's Eye,1,Botanist,4,,0,2,1,0,0,0,0
+Speed Sharpening,1,Item Prolonger,2,Geologist,2,1,1,0,0,0,0
+Fire Attack,1,Divine Blessing,3,,0,2,1,0,0,0,0
+Power Prolonger,1,Critical Eye,1,Flinch Free,3,2,1,0,0,0,0
+Critical Status,1,Critical Eye,1,Elemental Absorption,1,1,0,0,0,0,0
+Critical Status,3,Peak Performance,1,Bombardier,1,2,0,0,0,0,0
+Water Attack,1,Peak Performance,1,Defense Boost,3,3,0,0,0,0,0
+Horn Maestro,2,Resentment,1,Peak Performance,1,2,0,0,0,0,0
+Sleep Attack,1,Earplugs,1,Coalescence,1,1,1,0,0,0,0
+Thunder Attack,1,Latent Power,1,,0,2,1,0,0,0,0
+Critical Element,1,Power Prolonger,1,Iron Skin,3,1,0,0,0,0,0
+Slugger,1,Partbreaker,2,,0,1,1,0,0,0,0
+Water Attack,2,Rapid Morph,1,Focus,1,1,0,0,0,0,0
+Charge Master,1,Blight Resistance,1,Stamina Surge,1,1,1,0,0,0,0
+Ice Attack,1,Wide-Range,3,Quick Sheathe,2,2,0,0,0,0,0
+Horn Maestro,1,Recovery Up,3,,0,2,1,0,0,0,0
+Sleep Attack,1,Recovery Up,3,,0,1,1,0,0,0,0
+Razor Sharp,1,Stamina Surge,1,Windproof,2,2,1,0,0,0,0
+Speed Sharpening,1,Dragon Resistance,2,Geologist,2,2,1,0,0,0,0
+Airborne,1,Adrenaline Rush,1,,0,1,0,0,0,0,0
+Paralysis Attack,1,Earplugs,2,,0,1,1,0,0,0,0
+Focus,2,Guard,1,Antivirus,3,1,0,0,0,0,0
+Poison Attack,1,Evade Window,2,Quick Sheathe,2,2,0,0,0,0,0
+Rapid Morph,1,Coalescence,2,,0,2,0,0,0,0,0
+Load Shells,1,Elemental Absorption,1,,0,3,0,0,0,0,0
+Ballistics,2,Resentment,1,Recovery Speed,2,1,1,0,0,0,0
+Bludgeoner,1,Peak Performance,1,Blight Resistance,1,2,1,0,0,0,0
+Paralysis Attack,1,Critical Status,1,Latent Power,1,2,1,0,0,0,0
+Paralysis Attack,1,Evade Window,2,Intimidator,2,2,1,0,0,0,0
+Rapid Morph,1,Heroics,2,Coalescence,1,3,0,0,0,0,0
+Handicraft,1,Artillery,1,Foray,1,2,1,0,0,0,0
+Critical Eye,2,Intimidator,2,Water Resistance,2,1,0,0,0,0,0
+Critical Eye,2,Critical Element,1,Speed Sharpening,1,2,0,0,0,0,0
+Ballistics,1,Counterstrike,1,Poison Resistance,2,2,1,0,0,0,0
+Artillery,1,Paralysis Resistance,2,Thunder Resistance,2,2,0,0,0,0,0
+Dragon Attack,1,Evade Extender,1,Wide-Range,3,2,1,0,0,0,0
+Bludgeoner,1,Defense Boost,4,,0,3,0,0,0,0,0
+Horn Maestro,1,Tremor Resistance,2,Recovery Up,2,3,0,0,0,0,0
+Thunder Attack,2,Water Resistance,2,Bind Resistance,2,2,0,0,0,0,0
+Stamina Thief,2,Counterstrike,1,Defense Boost,3,1,1,0,0,0,0
+Water Attack,2,Foray,1,,0,1,0,0,0,0,0
+Razor Sharp,1,Counterstrike,1,Defense Boost,3,2,0,0,0,0,0
+Fire Attack,2,Flinch Free,2,Constitution,3,1,0,0,0,0,0
+Razor Sharp,1,Attack Boost,1,Iron Skin,3,2,0,0,0,0,0
+Stamina Thief,1,Blight Resistance,1,Stun Resistance,2,3,0,0,0,0,0
+Punishing Draw,1,Counterstrike,1,Intimidator,2,2,0,0,0,0,0
+Punishing Draw,2,Evade Window,2,Earplugs,1,1,0,0,0,0,0
+Water Attack,1,Mushroomancer,1,Free Meal,2,2,0,0,0,0,0
+Razor Sharp,1,Maximum Might,1,Blight Resistance,1,3,0,0,0,0,0
+Thunder Attack,1,Adrenaline Rush,1,,0,3,0,0,0,0,0
+Opening Shot,1,Peak Performance,2,,0,2,1,0,0,0,0
+Critical Draw,2,Stamina Surge,2,,0,1,1,0,0,0,0
+Poison Attack,1,Mind's Eye,1,Elemental Absorption,1,2,1,0,0,0,0
+Opening Shot,1,Tool Specialist,3,,0,2,1,0,0,0,0
+Power Prolonger,2,Adrenaline Rush,1,,0,2,1,0,0,0,0
+Poison Attack,2,Latent Power,1,,0,1,0,0,0,0,0
+Power Prolonger,1,Bombardier,2,Hunger Resistance,2,2,0,0,0,0,0
+Fire Attack,1,Heroics,3,,0,3,0,0,0,0,0
+Punishing Draw,1,Thunder Resistance,3,,0,1,1,0,0,0,0
+Offensive Guard,1,Wide-Range,4,,0,1,1,0,0,0,0
+Critical Eye,2,Dragon Attack,1,Maximum Might,1,1,1,0,0,0,0
+Dragon Attack,2,Sleep Attack,1,Speed Eating,3,2,0,0,0,0,0
+Critical Draw,1,Elemental Absorption,1,,0,3,0,0,0,0,0
+Exhaust Functionality,1,Evade Extender,1,Iron Skin,2,2,1,0,0,0,0
+Poison Attack,1,Partbreaker,1,Paralysis Resistance,2,2,1,0,0,0,0
+Fire Attack,1,Coalescence,1,Recovery Up,2,2,0,0,0,0,0
+Charge Master,2,Tetrad Shot,1,Peak Performance,1,1,0,0,1,0,0
+Paralysis Attack,3,Intimidator,3,,0,0,0,0,1,0,0
+Handicraft,2,Artillery,1,Punishing Draw,1,1,0,0,0,0,0
+Rapid Morph,3,Elemental Absorption,1,,0,1,1,0,0,0,0
+Power Prolonger,3,Adrenaline Rush,1,,0,1,0,0,0,0,0
+Protective Polish,3,Bleeding Resistance,3,,0,1,0,0,0,0,0
+Mind's Eye,3,Flinch Free,2,Botanist,2,1,1,0,0,0,0
+Guard,3,Marathon Runner,3,,0,1,1,0,0,0,0
+Paralysis Attack,1,Mushroomancer,2,,0,2,0,0,0,0,0
+Poison Attack,1,Adrenaline Rush,1,,0,3,0,0,0,0,0
+Horn Maestro,1,Bleeding Resistance,2,Marathon Runner,2,1,1,0,0,0,0
+Special Ammo Boost,1,Peak Performance,1,Intimidator,2,3,0,0,0,0,0
+Charge Up,1,Blight Resistance,1,Windproof,2,1,1,0,0,0,0
+Guard,1,Ambush,2,,0,2,0,0,0,0,0
+Sleep Attack,1,Foray,1,,0,2,1,0,0,0,0
+Punishing Draw,1,Free Meal,3,,0,2,0,0,0,0,0
+Sleep Attack,1,Special Ammo Boost,1,Agitator,1,2,1,0,0,0,0
+Focus,2,Blast Resistance,2,Thunder Resistance,2,2,1,0,0,0,0
+Critical Element,1,Recovery Up,3,,0,1,1,0,0,0,0
+Bludgeoner,1,Flayer,1,,0,3,0,0,0,0,0
+Speed Sharpening,2,Tool Specialist,2,Maximum Might,1,2,1,0,0,0,0
+Ballistics,1,Aquatic/Oilsilt Mobility,2,Adaptability,2,2,1,0,0,0,0
+Special Ammo Boost,2,Divine Blessing,2,Paralysis Resistance,2,1,0,0,0,0,0
+Bludgeoner,1,Protective Polish,1,Flayer,1,1,0,0,0,0,0
+Mind's Eye,1,Tool Specialist,3,,0,3,0,0,0,0,0
+Poison Attack,1,Earplugs,2,,0,3,0,0,0,0,0
+Punishing Draw,1,Thunder Attack,1,Constitution,4,1,1,0,0,0,0
+Punishing Draw,1,Evade Window,2,Tool Specialist,2,3,0,0,0,0,0
+Critical Element,1,Ambush,1,Partbreaker,1,2,1,0,0,0,0
+Mind's Eye,1,Foray,1,,0,3,0,0,0,0,0
+Fire Attack,1,Critical Element,1,Poison Resistance,3,1,1,0,0,0,0
+Focus,1,Mushroomancer,1,Quick Sheathe,2,2,0,0,0,0,0
+Thunder Attack,1,Stamina Surge,1,Heroics,2,1,1,0,0,0,0
+Tetrad Shot,1,Survival Expert,3,,0,2,1,0,0,0,0
+Critical Status,1,Maximum Might,2,,0,2,0,0,0,0,0
+Mind's Eye,1,Bleeding Resistance,2,Iron Skin,2,3,0,0,0,0,0
+Critical Eye,1,Coalescence,1,Peak Performance,1,2,1,0,0,0,0
+Critical Status,1,Stamina Surge,1,Partbreaker,1,2,1,0,0,0,0
+Critical Draw,2,Foray,1,,0,2,1,0,0,0,0
+Punishing Draw,2,Stamina Surge,2,,0,2,1,0,0,0,0
+Charge Master,1,Blight Resistance,2,,0,3,0,0,0,0,0
+Tetrad Shot,1,Ambush,1,Antivirus,2,1,1,0,0,0,0
+Punishing Draw,1,Mushroomancer,1,Resentment,1,2,0,0,0,0,0
+Ballistics,1,Mushroomancer,1,Evade Extender,1,1,1,0,0,0,0
+Thunder Attack,1,Slugger,1,Antivirus,3,1,1,0,0,0,0
+Guard,1,Item Prolonger,3,,0,2,0,0,0,0,0
+Ice Attack,1,Evade Window,2,Fire Resistance,2,2,0,0,0,0,0
+Punishing Draw,1,Defense Boost,3,Bleeding Resistance,2,3,0,0,0,0,0
+Paralysis Attack,1,Blast Resistance,2,Recovery Speed,2,2,0,0,0,0,0
+Critical Eye,1,Heroics,3,,0,2,1,0,0,0,0
+Special Ammo Boost,2,Windproof,2,Speed Eating,2,1,1,0,0,0,0
+Protective Polish,1,Partbreaker,1,Recovery Speed,2,2,0,0,0,0,0
+Tetrad Shot,1,Coalescence,1,Evade Window,2,2,0,0,0,0,0
+Guard Up,2,Burst,1,,0,1,1,0,0,0,0
+Special Ammo Boost,1,Power Prolonger,1,Stun Resistance,3,2,1,0,0,0,0
+Critical Element,1,Evade Window,2,Constitution,3,1,1,0,0,0,0
+Water Attack,1,Counterstrike,2,,0,2,0,0,0,0,0
+Critical Element,1,Counterstrike,2,,0,1,1,0,0,0,0
+Critical Eye,1,Blight Resistance,1,Earplugs,1,1,1,0,0,0,0
+Guard,1,Heroics,3,,0,3,0,0,0,0,0
+Handicraft,1,Evade Extender,1,Blast Resistance,2,1,1,0,0,0,0
+Attack Boost,1,Peak Performance,2,,0,2,0,0,0,0,0
+Punishing Draw,2,Blight Resistance,2,,0,1,0,0,0,0,0
+Water Attack,1,Evade Extender,2,,0,3,0,0,0,0,0
+Guard,1,Dragon Resistance,2,Bombardier,2,2,1,0,0,0,0
+Guard Up,2,Ambush,2,,0,1,0,0,0,0,0
+Slugger,1,Blight Resistance,1,Partbreaker,1,3,0,0,0,0,0
+Dragon Attack,1,Botanist,3,Adaptability,2,2,0,0,0,0,0
+Focus,1,Ballistics,1,Botanist,4,1,0,0,0,0,0
+Protective Polish,1,Agitator,1,,0,3,0,0,0,0,0
+Bludgeoner,2,Elemental Absorption,1,,0,2,0,0,0,0,0
+Offensive Guard,2,Coalescence,1,Blight Resistance,1,1,1,0,0,0,0
+Sleep Attack,1,Weakness Exploit,1,,0,2,1,0,0,0,0
+Poison Attack,1,Recovery Speed,2,Dragon Resistance,2,2,0,0,0,0,0
+Slugger,1,Recovery Up,3,,0,2,1,0,0,0,0
+Load Shells,1,Peak Performance,1,Stamina Surge,1,3,0,0,0,0,0
+Poison Duration Up,1,Recovery Up,2,Speed Eating,2,1,0,0,0,0,0
+Charge Master,2,Counterstrike,1,Earplugs,1,1,1,0,0,0,0
+Guard Up,1,Attack Boost,1,Thunder Resistance,3,2,0,0,0,0,0
+Speed Sharpening,1,Poison Resistance,3,,0,2,0,0,0,0,0
+Dragon Attack,1,Thunder Resistance,3,,0,3,0,0,0,0,0
+Guard,1,Coalescence,1,Earplugs,1,2,0,0,0,0,0
+Power Prolonger,2,Fire Resistance,2,Marathon Runner,2,1,0,0,0,0,0
+Water Attack,2,Resentment,1,Survival Expert,2,2,1,0,0,0,0
+Mind's Eye,1,Maximum Might,1,Windproof,2,2,1,0,0,0,0
+Fire Attack,1,Poison Resistance,2,Botanist,3,1,1,0,0,0,0
+Critical Element,1,Stamina Surge,1,Stun Resistance,2,2,0,0,0,0,0
+Razor Sharp,1,Ambush,1,Stench Resistance,2,2,1,0,0,0,0
+Handicraft,1,Peak Performance,1,Sleep Resistance,2,2,0,0,0,0,0
+Blast Attack,1,Flinch Free,2,Stun Resistance,2,1,1,0,0,0,0
+Charge Up,1,Free Meal,2,Marathon Runner,2,2,0,0,0,0,0
+Paralysis Attack,1,Tool Specialist,2,Wide-Range,3,2,1,0,0,0,0
+Paralysis Attack,1,Stamina Surge,1,Bombardier,2,1,1,0,0,0,0
+Punishing Draw,1,Heroics,2,Ambush,1,2,1,0,0,0,0
+Poison Attack,1,Free Meal,3,,0,2,1,0,0,0,0
+Ballistics,1,Counterstrike,1,Evade Window,2,2,1,0,0,0,0
+Load Shells,1,Blight Resistance,1,Flinch Free,2,1,1,0,0,0,0
+Ballistics,1,Opening Shot,1,Sleep Resistance,3,1,0,0,0,0,0
+Load Shells,1,Bombardier,2,Item Prolonger,2,2,1,0,0,0,0
+Speed Sharpening,1,Mushroomancer,1,Blight Resistance,1,2,0,0,0,0,0
+Handicraft,2,Antivirus,2,Item Prolonger,2,1,0,0,0,0,0
+Handicraft,1,Ambush,1,Evade Extender,1,2,1,0,0,0,0
+Slugger,2,Earplugs,2,,0,2,1,0,0,0,0
+Exhaust Functionality,1,Partbreaker,1,Maximum Might,1,1,1,0,0,0,0
+Offensive Guard,2,Blast Resistance,2,Defense Boost,3,2,1,0,0,0,0
+Guard Up,1,Weakness Exploit,1,,0,1,1,0,0,0,0
+Power Prolonger,1,Poison Attack,1,Survival Expert,3,2,1,0,0,0,0
+Offensive Guard,3,Free Meal,3,,0,2,0,0,0,0,0
+Thunder Attack,3,Water Resistance,3,,0,1,0,0,0,0,0
+Ballistics,3,Antivirus,2,Item Prolonger,1,1,0,0,0,0,0
+Critical Status,2,Blight Resistance,1,Evade Window,2,2,0,0,0,0,0
+Load Shells,1,Earplugs,2,,0,3,0,0,0,0,0
+Charge Up,1,Peak Performance,1,Ice Resistance,2,2,1,0,0,0,0
+Critical Element,1,Burst,1,,0,1,1,0,0,0,0
+Dragon Attack,1,Intimidator,2,Bind Resistance,2,2,1,0,0,0,0
+Critical Draw,3,Item Prolonger,3,,0,1,1,0,0,0,0
+Attack Boost,1,Constitution,4,,0,2,1,0,0,0,0
+Critical Status,1,Item Prolonger,3,,0,2,1,0,0,0,0
+Thunder Attack,1,Sleep Attack,1,Latent Power,1,2,0,0,0,0,0
+Punishing Draw,1,Evade Window,2,Tool Specialist,2,3,0,0,0,0,0
+Protective Polish,1,Bombardier,3,,0,2,1,0,0,0,0
+Blast Attack,1,Hunger Resistance,3,,0,2,1,0,0,0,0
+Guard Up,2,Botanist,3,Fire Resistance,2,1,1,0,0,0,0
+Critical Element,3,Bind Resistance,3,,0,1,1,0,0,0,0
+Critical Status,2,Intimidator,2,Constitution,3,2,0,0,0,0,0
+Poison Attack,1,Maximum Might,1,Item Prolonger,2,2,0,0,0,0,0
+Load Shells,1,Elemental Absorption,1,,0,2,0,0,0,0,0
+Handicraft,1,Divine Blessing,2,Quick Sheathe,2,2,0,0,0,0,0
+Poison Attack,2,Survival Expert,2,Speed Eating,2,2,1,0,0,0,0
+Rapid Morph,1,Evade Window,3,,0,3,0,0,0,0,0
+Rapid Morph,2,Coalescence,1,Tool Specialist,2,1,0,0,0,0,0
+Guard,1,Earplugs,1,Evade Extender,1,2,0,0,0,0,0
+Critical Eye,2,Heroics,2,Earplugs,1,1,0,0,0,0,0
+Fire Attack,2,Convert Element,1,,0,2,0,0,0,0,0
+Blast Attack,1,Foray,1,,0,2,0,0,0,0,0
+Guard,2,Ballistics,1,Stun Resistance,3,2,0,0,0,0,0
+Fire Attack,1,Convert Element,1,,0,3,0,0,0,0,0
+Protective Polish,1,Mushroomancer,2,,0,3,0,0,0,0,0
+Critical Status,1,Defense Boost,3,Intimidator,2,3,0,0,0,0,0
+Poison Attack,1,Ballistics,1,Water Resistance,3,1,1,0,0,0,0
+Poison Functionality,1,Partbreaker,1,Evade Extender,1,1,1,0,0,0,0
+Fire Attack,1,Punishing Draw,1,Burst,1,1,0,0,0,0,0
+Handicraft,2,Adrenaline Rush,1,,0,1,1,0,0,0,0
+Thunder Attack,1,Sleep Resistance,2,Thunder Resistance,2,3,0,0,0,0,0
+Artillery,2,Counterstrike,1,Coalescence,1,1,0,0,0,0,0
+Slugger,3,Convert Element,1,,0,2,0,0,0,0,0
+Guard Up,2,Partbreaker,2,,0,1,0,0,0,0,0
+Critical Eye,1,Guard Up,1,Poison Resistance,3,1,1,0,0,0,0
+Sleep Attack,1,Tool Specialist,2,Resentment,1,3,0,0,0,0,0
+Ice Attack,1,Burst,1,,0,2,1,0,0,0,0
+Protective Polish,1,Critical Draw,1,Free Meal,3,2,0,0,0,0,0
+Protective Polish,2,Earplugs,1,Coalescence,1,2,0,0,0,0,0
+Thunder Attack,1,Fire Resistance,3,,0,3,0,0,0,0,0
+Poison Attack,1,Recovery Speed,3,,0,1,1,0,0,0,0
+Punishing Draw,1,Geologist,3,,0,3,0,0,0,0,0
+Paralysis Attack,1,Mushroomancer,1,Evade Extender,1,2,1,0,0,0,0
+Offensive Guard,1,Resentment,1,Tool Specialist,2,2,1,0,0,0,0
+Critical Eye,2,Agitator,1,,0,2,0,0,0,0,0
+Focus,1,Item Prolonger,3,,0,1,1,0,0,0,0
+Opening Shot,2,Water Attack,1,Dragon Attack,1,1,1,0,0,0,0
+Critical Draw,3,Agitator,1,,0,1,1,0,0,0,0
+Punishing Draw,2,Mushroomancer,1,Recovery Speed,2,1,1,0,0,0,0
+Airborne,1,Weakness Exploit,1,,0,2,0,0,0,0,0
+Horn Maestro,2,Botanist,3,Antivirus,2,2,1,0,0,0,0
+Load Shells,1,Adrenaline Rush,1,,0,2,0,0,0,0,0
+Razor Sharp,1,Agitator,1,,0,1,1,0,0,0,0
+Rapid Morph,2,Ambush,1,Maximum Might,1,1,0,0,0,0,0
+Blast Attack,1,Recovery Up,3,,0,2,0,0,0,0,0
+Paralysis Attack,1,Counterstrike,1,Free Meal,2,2,1,0,0,0,0
+Fire Attack,2,Peak Performance,1,Recovery Speed,2,1,1,0,0,0,0
+Sleep Attack,1,Partbreaker,1,Geologist,2,2,1,0,0,0,0
+Critical Draw,2,Ice Attack,1,Peak Performance,1,1,1,0,0,0,0
+Power Prolonger,1,Critical Eye,1,Agitator,1,2,0,0,0,0,0
+Charge Up,1,Stamina Surge,1,Mushroomancer,1,2,1,0,0,0,0
+Horn Maestro,2,Ambush,1,Peak Performance,1,1,1,0,0,0,0
+Charge Master,2,Elemental Absorption,1,,0,2,1,0,0,0,0
+Special Ammo Boost,1,Stamina Surge,2,,0,2,0,0,0,0,0
+Bludgeoner,1,Constitution,4,,0,2,1,0,0,0,0
+Blast Attack,2,Convert Element,1,,0,1,1,0,0,0,0
+Special Ammo Boost,1,Hunger Resistance,3,,0,2,1,0,0,0,0
+Critical Element,1,Adrenaline Rush,1,,0,2,1,0,0,0,0
+Charge Up,1,Paralysis Attack,1,Burst,1,2,0,0,0,0,0
+Load Shells,2,Evade Extender,1,Counterstrike,1,2,0,0,0,0,0
+Focus,1,Weakness Exploit,1,,0,2,0,0,0,0,0
+Charge Master,1,Evade Window,2,Partbreaker,1,2,0,0,0,0,0
+Tetrad Shot,2,Counterstrike,1,Tool Specialist,2,1,1,0,0,0,0
+Paralysis Attack,1,Counterstrike,2,,0,2,0,0,0,0,0
+Guard,1,Earplugs,1,Survival Expert,2,3,0,0,0,0,0
+Razor Sharp,1,Mushroomancer,1,Recovery Speed,2,2,1,0,0,0,0
+Power Prolonger,1,Recovery Speed,3,,0,3,0,0,0,0,0
+Poison Attack,1,Ice Resistance,3,,0,2,1,0,0,0,0
+Mind's Eye,1,Critical Draw,1,Speed Eating,3,2,1,0,0,0,0
+Stamina Thief,1,Partbreaker,1,Peak Performance,1,1,1,0,0,0,0
+Charge Up,1,Evade Window,2,Evade Extender,1,2,1,0,0,0,0
+Power Prolonger,2,Convert Element,1,,0,2,0,0,0,0,0
+Guard,1,Defense Boost,3,Paralysis Resistance,2,2,1,0,0,0,0
+Handicraft,3,Foray,1,,0,0,0,0,1,0,0
+Poison Attack,1,Bind Resistance,3,,0,2,0,0,0,0,0
+Paralysis Attack,1,Peak Performance,1,Iron Skin,2,3,0,0,0,0,0
+Master's Touch,1,Fire Resistance,3,,0,1,0,0,0,0,0
+Handicraft,1,Foray,1,,0,2,0,0,0,0,0
+Water Attack,1,Latent Power,1,,0,3,0,0,0,0,0
+Normal Shots,1,Stun Resistance,3,,0,1,1,0,0,0,0
+Water Attack,2,Flayer,1,,0,1,1,0,0,0,0
+Handicraft,3,Divine Blessing,2,Flinch Free,1,1,0,0,0,0,0
+Mind's Eye,1,Dragon Resistance,3,,0,2,0,0,0,0,0
+Critical Boost,1,Attack Boost,1,Thunder Attack,1,2,0,0,0,0,0
+Critical Eye,1,Heroics,3,,0,2,1,0,0,0,0
+Charge Master,1,Mushroomancer,2,,0,2,1,0,0,0,0
+Slugger,1,Geologist,2,Recovery Up,2,1,1,0,0,0,0
+Stamina Thief,1,Counterstrike,1,Quick Sheathe,2,2,0,0,0,0,0
+Critical Draw,1,Heroics,2,Partbreaker,1,3,0,0,0,0,0
+Load Shells,1,Maximum Might,1,Recovery Up,2,1,1,0,0,0,0
+Rapid Fire Up,1,Recovery Speed,3,,0,0,0,0,1,0,0
+Water Attack,3,Bombardier,2,Wide-Range,2,1,1,0,0,0,0
+Opening Shot,1,Tool Specialist,2,Earplugs,1,2,0,0,0,0,0
+Punishing Draw,1,Adrenaline Rush,1,,0,3,0,0,0,0,0
+Critical Status,2,Defense Boost,3,Stun Resistance,2,2,1,0,0,0,0
+Power Prolonger,1,Blight Resistance,2,,0,1,1,0,0,0,0
+Sleep Attack,1,Evade Extender,1,Heroics,2,1,1,0,0,0,0
+Punishing Draw,2,Resentment,2,,0,1,0,0,0,0,0
+Opening Shot,1,Constitution,3,Recovery Up,2,3,0,0,0,0,0
+Mind's Eye,1,Burst,1,,0,2,1,0,0,0,0
+Power Prolonger,2,Convert Element,1,,0,1,0,0,0,0,0
+Handicraft,1,Geologist,2,Paralysis Resistance,2,1,1,0,0,0,0
+Water Attack,1,Paralysis Resistance,2,Divine Blessing,2,1,1,0,0,0,0
+Horn Maestro,2,Intimidator,2,Quick Sheathe,2,2,1,0,0,0,0
+Rapid Morph,1,Focus,1,Weakness Exploit,1,2,0,0,0,0,0
+Charge Master,1,Latent Power,1,,0,2,0,0,0,0,0
+Offensive Guard,2,Coalescence,1,Stamina Surge,1,1,1,0,0,0,0
+Poison Attack,1,Partbreaker,1,Resentment,1,3,0,0,0,0,0
+Dragon Attack,2,Evade Extender,1,Sleep Resistance,2,1,1,0,0,0,0
+Razor Sharp,1,Ambush,1,Bombardier,2,2,1,0,0,0,0
+Opening Shot,2,Ambush,1,Stamina Surge,1,1,1,0,0,0,0
+Critical Draw,1,Bombardier,3,,0,2,0,0,0,0,0
+Thunder Attack,1,Resentment,1,Tremor Resistance,2,3,0,0,0,0,0
+Focus,1,Weakness Exploit,1,,0,1,1,0,0,0,0
+Protective Polish,1,Slugger,1,Divine Blessing,3,2,1,0,0,0,0
+Critical Draw,1,Bleeding Resistance,2,Paralysis Resistance,2,2,1,0,0,0,0
+Protective Polish,1,Hunger Resistance,3,,0,3,0,0,0,0,0
+Load Shells,1,Blast Resistance,2,Recovery Up,2,2,0,0,0,0,0
+Sleep Attack,1,Tool Specialist,2,Dragon Resistance,2,1,1,0,0,0,0
+Attack Boost,1,Earplugs,1,Peak Performance,1,2,1,0,0,0,0
+Guard Up,2,Weakness Exploit,1,,0,2,1,0,0,0,0
+Blast Attack,1,Resentment,1,Heroics,2,3,0,0,0,0,0
+Ballistics,2,Peak Performance,2,,0,1,0,0,0,0,0
+Bludgeoner,1,Tool Specialist,2,Counterstrike,1,2,0,0,0,0,0
+Fire Attack,1,Sleep Resistance,2,Iron Skin,2,2,1,0,0,0,0
+Offensive Guard,1,Bind Resistance,3,,0,2,0,0,0,0,0
+Protective Polish,3,Coalescence,1,Stun Resistance,1,1,0,0,0,0,0
+Attack Boost,1,Item Prolonger,3,,0,3,0,0,0,0,0
+Blast Attack,2,Sleep Resistance,2,Survival Expert,2,2,0,0,0,0,0
+Attack Boost,1,Maximum Might,1,Bind Resistance,2,2,0,0,0,0,0
+Stamina Thief,2,Mushroomancer,2,,0,2,1,0,0,0,0
+Sleep Attack,1,Tool Specialist,3,,0,3,0,0,0,0,0
+Focus,2,Critical Draw,1,Earplugs,1,1,1,0,1,0,0
+Water Attack,1,Earplugs,1,Hunger Resistance,2,2,0,0,0,0,0
+Opening Shot,2,Ice Attack,1,Power Prolonger,1,2,0,0,0,0,0
+Guard Up,2,Critical Draw,1,Poison Attack,1,1,1,0,0,0,0
+Water Attack,2,Tetrad Shot,1,Evade Window,2,1,1,0,0,0,0
+Paralysis Attack,2,Sleep Attack,1,Adrenaline Rush,1,2,0,0,0,0,0
+Paralysis Attack,2,Water Attack,1,Antivirus,3,2,0,0,0,0,0
+Critical Eye,1,Resentment,2,,0,3,0,0,0,0,0
+Blast Attack,1,Partbreaker,1,Geologist,2,2,0,0,0,0,0
+Power Prolonger,1,Opening Shot,1,Iron Skin,3,2,0,0,0,0,0
+Razor Sharp,1,Convert Element,1,,0,2,0,0,0,0,0
+Paralysis Attack,1,Coalescence,1,Stun Resistance,2,1,1,0,0,0,0
+Rapid Morph,2,Slugger,1,Recovery Up,3,1,0,0,0,0,0
+Ballistics,1,Stun Resistance,3,,0,1,1,0,0,0,0
+Piercing Shots,1,Geologist,3,,0,1,0,0,0,0,0
+Charge Master,1,Sleep Resistance,3,,0,2,0,0,0,0,0
+Stamina Thief,1,Heroics,2,Blight Resistance,1,2,1,0,0,0,0
+Razor Sharp,1,Hunger Resistance,2,Water Resistance,2,3,0,0,0,0,0
+Mind's Eye,1,Survival Expert,2,Item Prolonger,2,1,1,0,0,0,0
+Mind's Eye,2,Divine Blessing,2,Survival Expert,2,2,1,0,0,0,0
+Slugger,2,Partbreaker,2,,0,1,1,0,0,0,0
+Bludgeoner,2,Paralysis Attack,1,Heroics,2,0,0,0,1,0,0
+Punishing Draw,3,Flayer,1,,0,1,0,0,0,0,0
+Charge Master,2,Adaptability,2,Defense Boost,3,2,1,0,0,0,0
+Horn Maestro,1,Stamina Surge,1,Evade Extender,1,1,1,0,0,0,0
+Guard Up,1,Razor Sharp,1,Intimidator,3,2,0,0,0,0,0
+Ballistics,1,Quick Sheathe,2,Recovery Up,2,3,0,0,0,0,0
+Razor Sharp,1,Thunder Resistance,2,Stench Resistance,2,2,1,0,0,0,0
+Thunder Attack,2,Earplugs,1,Divine Blessing,2,1,0,0,0,0,0
+Handicraft,3,Ambush,1,Constitution,2,1,0,0,0,0,0
+Horn Maestro,1,Mushroomancer,1,Sleep Resistance,2,1,1,0,0,0,0
+Special Ammo Boost,1,Burst,1,,0,2,1,0,0,0,0
+Guard,2,Ice Resistance,2,Thunder Resistance,2,2,0,0,0,0,0
+Paralysis Attack,1,Counterstrike,2,,0,3,0,0,0,0,0
+Offensive Guard,3,Thunder Resistance,3,,0,2,0,0,0,0,0
+Attack Boost,2,Mushroomancer,2,,0,1,0,0,0,0,0
+Offensive Guard,1,Quick Sheathe,3,,0,2,0,0,0,0,0
+Critical Eye,2,Mushroomancer,2,,0,2,0,0,0,0,0
+Water Attack,1,Resentment,1,Speed Eating,2,3,0,0,0,0,0
+Power Prolonger,1,Speed Eating,3,,0,2,1,0,0,0,0
+Bludgeoner,2,Evade Window,3,,0,1,1,0,0,0,0
+Guard Up,2,Maximum Might,1,Paralysis Resistance,2,2,1,0,0,0,0
+Sleep Attack,1,Bombardier,2,Poison Resistance,2,3,0,0,0,0,0
+Sleep Attack,2,Water Attack,1,Ballistics,1,1,0,0,0,0,0
+Dragon Attack,2,Offensive Guard,1,Critical Status,1,1,1,0,0,0,0
+Master's Touch,1,Quick Sheathe,2,Free Meal,1,1,0,0,0,0,0
+Water Attack,2,Mind's Eye,1,Focus,1,2,0,0,0,0,0
+Bludgeoner,3,Convert Element,1,,0,0,0,0,1,0,0
+Ice Attack,2,Punishing Draw,1,Power Prolonger,1,1,1,0,0,0,0
+Handicraft,2,Thunder Attack,1,Attack Boost,1,1,0,0,0,0,0
+Opening Shot,3,Fire Resistance,3,,0,1,1,0,0,0,0
+Protective Polish,3,Tremor Resistance,3,,0,2,0,0,0,0,0
+Fire Attack,3,Recovery Up,3,,0,1,0,0,0,0,0
+Punishing Draw,3,Recovery Speed,3,,0,2,0,0,0,0,0
+Slugger,3,Burst,1,,0,1,0,0,0,0,0
+Guard,3,Recovery Up,2,Bombardier,1,1,1,0,0,0,0
+Water Attack,3,Ice Resistance,2,Blast Resistance,1,2,0,0,0,0,0
+Stamina Thief,1,Agitator,1,,0,2,1,0,0,0,0
+Handicraft,1,Item Prolonger,2,Thunder Resistance,2,3,0,0,0,0,0
+Critical Element,1,Coalescence,1,Antivirus,2,3,0,0,0,0,0
+Horn Maestro,2,Elemental Absorption,1,,0,2,1,0,0,0,0
+Guard,2,Ice Attack,1,Burst,1,1,0,0,1,0,0
+Critical Element,1,Ice Resistance,2,Speed Eating,2,3,0,0,0,0,0
+Razor Sharp,1,Heroics,3,,0,2,0,0,0,0,0
+Fire Attack,1,Constitution,3,Dragon Resistance,2,3,0,0,0,0,0
+Slugger,2,Punishing Draw,1,Counterstrike,1,1,0,0,1,0,0
+Critical Element,2,Horn Maestro,1,Speed Sharpening,1,1,0,0,0,0,0
+Critical Element,2,Razor Sharp,1,Evade Window,2,1,1,0,0,0,0
+Critical Draw,1,Attack Boost,1,Burst,1,2,1,0,0,0,0
+Bludgeoner,1,Coalescence,1,Blight Resistance,1,2,0,0,0,0,0
+Punishing Draw,1,Blast Resistance,2,Flinch Free,2,3,0,0,0,0,0
+Speed Sharpening,1,Paralysis Resistance,2,Geologist,2,2,1,0,0,0,0
+Blast Functionality,1,Peak Performance,1,Botanist,3,1,0,0,0,0,0
+Load Shells,2,Tool Specialist,2,Peak Performance,1,2,1,0,0,0,0
+Charge Master,1,Foray,1,,0,3,0,0,0,0,0
+Razor Sharp,1,Quick Sheathe,3,,0,2,1,0,0,0,0
+Thunder Attack,2,Evade Extender,1,Fire Resistance,2,2,1,0,0,0,0
+Stamina Thief,1,Botanist,3,Sleep Resistance,2,2,1,0,0,0,0
+Slugger,1,Latent Power,1,,0,3,0,0,0,0,0
+Tetrad Shot,2,Blast Attack,1,Recovery Up,3,1,0,0,1,0,0
+Guard,2,Convert Element,1,,0,2,0,0,0,0,0
+Blast Attack,1,Blight Resistance,2,,0,2,1,0,0,0,0
+Handicraft,1,Elemental Absorption,1,,0,3,0,0,0,0,0
+Load Shells,2,Blight Resistance,1,Peak Performance,1,1,0,0,0,0,0
+Ice Attack,1,Bombardier,3,,0,3,0,0,0,0,0
+Razor Sharp,1,Maximum Might,2,,0,2,0,0,0,0,0
+Guard Up,3,Coalescence,1,Aquatic/Oilsilt Mobility,1,1,1,0,0,0,0
+Guard Up,1,Poison Resistance,2,Antivirus,2,1,1,0,0,0,0
+Guard Up,1,Coalescence,2,,0,3,0,0,0,0,0
+Blast Functionality,1,Blight Resistance,2,,0,1,1,0,0,0,0
+Dragon Attack,1,Bleeding Resistance,2,Dragon Resistance,2,2,0,0,0,0,0
+Guard Up,1,Attack Boost,1,Botanist,4,1,1,0,0,0,0
+Fire Attack,2,Dragon Resistance,2,Stun Resistance,2,2,0,0,0,0,0
+Rapid Morph,2,Convert Element,1,,0,1,1,0,0,0,0
+Dragon Attack,1,Coalescence,1,Botanist,3,2,0,0,0,0,0
+Charge Master,1,Stamina Surge,2,,0,2,1,0,0,0,0
+Focus,1,Power Prolonger,1,Convert Element,1,1,0,0,0,0,0
+Poison Attack,1,Botanist,4,,0,3,0,0,0,0,0
+Stamina Thief,1,Fire Resistance,3,,0,2,1,0,0,0,0
+Artillery,1,Evade Window,2,Evade Extender,1,2,0,0,0,0,0
+Razor Sharp,1,Elemental Absorption,1,,0,2,1,0,0,0,0
+Guard Up,1,Foray,1,,0,1,1,0,0,0,0
+Critical Eye,1,Flinch Free,2,Recovery Speed,2,2,0,0,0,0,0
+Thunder Attack,1,Earplugs,1,Quick Sheathe,2,1,1,0,0,0,0
+Special Ammo Boost,1,Elemental Absorption,1,,0,2,0,0,0,0,0
+Blast Attack,1,Latent Power,1,,0,2,0,0,0,0,0
+Guard Up,1,Flinch Free,3,,0,1,1,0,0,0,0
+Power Prolonger,1,Critical Element,1,Weakness Exploit,1,2,0,0,0,0,0
+Water Attack,1,Foray,1,,0,1,1,0,0,0,0
+Offensive Guard,1,Divine Blessing,2,Bind Resistance,2,1,1,0,0,0,0
+Rapid Fire Up,1,Marathon Runner,2,Bombardier,1,2,0,0,0,0,0
+Ice Attack,2,Blast Attack,1,Razor Sharp,1,1,0,0,1,0,0
+Protective Polish,3,Paralysis Resistance,3,,0,1,0,0,0,0,0
+Thunder Attack,2,Artillery,1,Burst,1,1,0,0,0,0,0
+Critical Status,2,Charge Master,1,Coalescence,1,3,0,0,0,0,0
+Punishing Draw,2,Critical Status,1,Water Resistance,3,1,1,0,0,0,0
+Protective Polish,2,Ice Attack,1,Special Ammo Boost,1,1,0,0,0,0,0
+Protective Polish,3,Speed Eating,3,,0,1,1,0,0,0,0
+Attack Boost,3,Peak Performance,1,Wide-Range,2,1,0,0,1,0,0
+Sleep Attack,2,Critical Element,1,Adrenaline Rush,1,0,0,0,1,0,0
+Fire Attack,3,Latent Power,1,,0,2,0,0,0,0,0
+Bludgeoner,3,Mushroomancer,1,Bombardier,1,0,0,0,1,0,0
+Handicraft,3,Blight Resistance,1,Wide-Range,2,1,0,0,0,0,0
+Ice Attack,2,Attack Boost,1,Convert Element,1,1,1,0,0,0,0
+Critical Eye,2,Load Shells,1,Punishing Draw,1,1,1,0,0,0,0
+Poison Duration Up,1,Load Shells,1,Resentment,1,2,0,0,0,0,0
+Fire Attack,2,Focus,1,Hunger Resistance,3,1,0,0,0,0,0
+Critical Eye,2,Water Attack,1,Thunder Attack,1,2,0,0,0,0,0
+Power Prolonger,3,Flayer,1,,0,1,1,0,0,0,0
+Dragon Attack,2,Mind's Eye,1,Bombardier,3,2,0,0,0,0,0
+Critical Draw,2,Sleep Attack,1,Flinch Free,3,1,1,0,0,0,0
+Handicraft,3,Burst,1,,0,2,0,0,0,0,0

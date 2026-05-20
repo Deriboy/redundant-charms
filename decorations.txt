@@ -1,0 +1,361 @@
+armor,1,Adaptability,1
+armor,1,Blast Resistance,1
+armor,1,Poison Resistance,1
+armor,1,Paralysis Resistance,1
+weapon,1,Artillery,1
+weapon,1,Attack Boost,1
+weapon,1,Tetrad Shot,1
+weapon,1,Blast Attack,1
+weapon,1,Fire Attack,1
+weapon,1,Bludgeoner,1
+weapon,1,Thunder Attack,1
+armor,1,Bombardier,1
+armor,1,Botanist,1
+armor,1,Flinch Free,1
+weapon,1,Charge Master,1
+armor,1,Cliffhanger,1
+weapon,1,Critical Element,1
+weapon,1,Critical Status,1
+weapon,1,Critical Boost,1
+armor,1,Iron Skin,1
+armor,1,Defense Boost,1
+armor,1,Leap of Faith,1
+weapon,1,Dragon Attack,1
+armor,1,Dragon Resistance,1
+weapon,1,Stamina Thief,1
+weapon,1,Critical Draw,1
+armor,1,Item Prolonger,1
+weapon,1,Power Prolonger,1
+armor,1,Bind Resistance,1
+weapon,1,Critical Eye,1
+armor,1,Fire Resistance,1
+armor,1,Blindsider,1
+weapon,1,Focus,1
+armor,1,Tremor Resistance,1
+armor,1,Wide-Range,1
+weapon,1,Ice Attack,1
+weapon,1,Punishing Draw,1
+armor,1,Geologist,1
+armor,1,Speed Eating,1
+weapon,1,Speed Sharpening,1
+armor,1,Self-Improvement,1
+weapon,1,Offensive Guard,1
+weapon,1,Handicraft,1
+armor,1,Hunger Resistance,1
+armor,1,Ice Resistance,1
+armor,1,Intimidator,1
+weapon,1,Guard,1
+weapon,1,Slugger,1
+armor,1,Jump Master,1
+weapon,1,Load Shells,1
+armor,1,Recovery Up,1
+weapon,1,Mind's Eye,1
+armor,1,Aquatic-Oilsilt Mobility,1
+weapon,1,Opening Shot,1
+weapon,1,Paralysis Attack,1
+armor,1,Sleep Resistance,1
+armor,1,Stench Resistance,1
+armor,1,Constitution,1
+weapon,1,Ballistics,1
+armor,1,Divine Blessing,1
+weapon,1,Rapid Morph,1
+armor,1,Outdoorsman,1
+weapon,1,Razor Sharp,1
+armor,1,Recovery Speed,1
+armor,1,Antivirus,1
+armor,1,Free Meal,1
+weapon,1,Protective Polish,1
+armor,1,Quick Sheathe,1
+weapon,1,Guard Up,1
+armor,1,Shock Absorber,1
+weapon,1,Sleep Attack,1
+armor,1,Entomologist,1
+armor,1,Marathon Runner,1
+armor,1,Stun Resistance,1
+weapon,1,Water Attack,1
+armor,1,Survival Expert,1
+armor,1,Bleeding Resistance,1
+armor,1,Thunder Resistance,1
+weapon,1,Special Ammo Boost,1
+weapon,1,Poison Attack,1
+armor,1,Water Resistance,1
+armor,1,Windproof,1
+armor,2,Ambush,1
+weapon,2,Artillery,2
+weapon,2,Attack Boost,2
+weapon,2,Tetrad Shot,2
+weapon,2,Blast Attack,2
+weapon,2,Blast Functionality,1
+weapon,2,Fire Attack,2
+weapon,2,Bludgeoner,2
+weapon,2,Thunder Attack,2
+weapon,2,Charge Master,2
+weapon,2,Charge Up,1
+armor,2,Counterstrike,1
+weapon,2,Critical Element,2
+weapon,2,Critical Status,2
+weapon,2,Critical Boost,2
+armor,2,Partbreaker,1
+weapon,2,Dragon Attack,2
+weapon,2,Stamina Thief,2
+weapon,2,Exhaust Functionality,1
+weapon,2,Critical Draw,2
+armor,2,Earplugs,1
+weapon,2,Power Prolonger,2
+armor,2,Evade Window,1
+weapon,2,Critical Eye,2
+armor,2,Peak Performance,1
+weapon,2,Airborne,1
+weapon,2,Focus,2
+weapon,2,Ice Attack,2
+armor,2,Mushroomancer,1
+armor,2,Resentment,1
+weapon,2,Punishing Draw,2
+weapon,2,Speed Sharpening,2
+weapon,2,Offensive Guard,2
+weapon,2,Handicraft,2
+weapon,2,Guard,2
+armor,2,Evade Extender,1
+weapon,2,Slugger,2
+weapon,2,Load Shells,2
+armor,2,Tool Specialist,1
+armor,2,Maximum Might,1
+weapon,2,Mind's Eye,2
+weapon,2,Opening Shot,2
+weapon,2,Paralysis Attack,2
+armor,2,Coalescence,1
+weapon,2,Poison Duration Up,1
+weapon,2,Poison Functionality,1
+armor,2,Heroics,1
+weapon,2,Ballistics,2
+weapon,2,Rapid Morph,2
+weapon,2,Razor Sharp,2
+armor,2,Stamina Surge,1
+weapon,2,Protective Polish,2
+weapon,2,Guard Up,2
+weapon,2,Sleep Attack,2
+weapon,2,Horn Maestro,1
+weapon,2,Water Attack,2
+weapon,2,Special Ammo Boost,2
+weapon,2,Poison Attack,2
+weapon,3,Artillery,3
+weapon,3,Attack Boost,3
+weapon,3,Tetrad Shot,3
+weapon,3,Tetrad Shot,3,Fire Attack,1
+weapon,3,Tetrad Shot,3,Thunder Attack,1
+weapon,3,Tetrad Shot,3,Dragon Attack,1
+weapon,3,Tetrad Shot,3,Ice Attack,1
+weapon,3,Tetrad Shot,3,Guard,1
+weapon,3,Tetrad Shot,3,Ballistics,1
+weapon,3,Tetrad Shot,3,Water Attack,1
+weapon,3,Blast Attack,3
+weapon,3,Fire Attack,3
+weapon,3,Fire Attack,3,Tetrad Shot,1
+weapon,3,Fire Attack,3,Critical Element,1
+weapon,3,Fire Attack,3,Power Prolonger,1
+weapon,3,Fire Attack,3,Focus,1
+weapon,3,Fire Attack,3,Offensive Guard,1
+weapon,3,Fire Attack,3,Handicraft,1
+weapon,3,Fire Attack,3,Guard,1
+weapon,3,Fire Attack,3,Slugger,1
+weapon,3,Fire Attack,3,Opening Shot,1
+weapon,3,Fire Attack,3,Ballistics,1
+weapon,3,Fire Attack,3,Rapid Morph,1
+weapon,3,Fire Attack,3,Razor Sharp,1
+weapon,3,Fire Attack,3,Guard Up,1
+weapon,3,Bludgeoner,3
+weapon,3,Thunder Attack,3
+weapon,3,Thunder Attack,3,Tetrad Shot,1
+weapon,3,Thunder Attack,3,Critical Element,1
+weapon,3,Thunder Attack,3,Power Prolonger,1
+weapon,3,Thunder Attack,3,Focus,1
+weapon,3,Thunder Attack,3,Offensive Guard,1
+weapon,3,Thunder Attack,3,Handicraft,1
+weapon,3,Thunder Attack,3,Guard,1
+weapon,3,Thunder Attack,3,Slugger,1
+weapon,3,Thunder Attack,3,Opening Shot,1
+weapon,3,Thunder Attack,3,Ballistics,1
+weapon,3,Thunder Attack,3,Rapid Morph,1
+weapon,3,Thunder Attack,3,Razor Sharp,1
+weapon,3,Thunder Attack,3,Guard Up,1
+armor,3,Burst,1
+armor,3,Agitator,1
+weapon,3,Charge Master,3
+weapon,3,Charge Up,1,Attack Boost,1
+weapon,3,Charge Up,1,Critical Draw,1
+weapon,3,Charge Up,1,Critical Eye,1
+weapon,3,Charge Up,1,Handicraft,1
+weapon,3,Charge Up,1,Slugger,1
+weapon,3,Charge Master,3,Handicraft,1
+weapon,3,Charge Master,3,Slugger,1
+armor,3,Adrenaline Rush,1
+weapon,3,Critical Element,3
+weapon,3,Critical Element,3,Fire Attack,1
+weapon,3,Critical Element,3,Thunder Attack,1
+weapon,3,Critical Element,3,Dragon Attack,1
+weapon,3,Critical Element,3,Ice Attack,1
+weapon,3,Critical Element,3,Handicraft,1
+weapon,3,Critical Element,3,Guard,1
+weapon,3,Critical Element,3,Slugger,1
+weapon,3,Critical Element,3,Water Attack,1
+weapon,3,Critical Element,3,Ballistics,1
+weapon,3,Critical Status,3
+weapon,3,Critical Status,3,Handicraft,1
+weapon,3,Critical Status,3,Guard,1
+weapon,3,Critical Status,3,Ballistics,1
+weapon,3,Critical Status,3,Slugger,1
+weapon,3,Critical Boost,3
+weapon,3,Dragon Attack,3
+weapon,3,Dragon Attack,3,Tetrad Shot,1
+weapon,3,Dragon Attack,3,Critical Element,1
+weapon,3,Dragon Attack,3,Power Prolonger,1
+weapon,3,Dragon Attack,3,Focus,1
+weapon,3,Dragon Attack,3,Offensive Guard,1
+weapon,3,Dragon Attack,3,Handicraft,1
+weapon,3,Dragon Attack,3,Guard,1
+weapon,3,Dragon Attack,3,Slugger,1
+weapon,3,Dragon Attack,3,Opening Shot,1
+weapon,3,Dragon Attack,3,Ballistics,1
+weapon,3,Dragon Attack,3,Rapid Morph,1
+weapon,3,Dragon Attack,3,Razor Sharp,1
+weapon,3,Dragon Attack,3,Guard Up,1
+weapon,3,Stamina Thief,3
+weapon,3,Critical Draw,3
+weapon,3,Power Prolonger,3
+weapon,3,Power Prolonger,3,Fire Attack,1
+weapon,3,Power Prolonger,3,Thunder Attack,1
+weapon,3,Power Prolonger,3,Dragon Attack,1
+weapon,3,Power Prolonger,3,Ice Attack,1
+weapon,3,Power Prolonger,3,Handicraft,1
+weapon,3,Power Prolonger,3,Water Attack,1
+weapon,3,Critical Eye,3
+armor,3,Flayer,1
+weapon,3,Airborne,1,Attack Boost,1
+weapon,3,Airborne,1,Critical Draw,1
+weapon,3,Airborne,1,Critical Eye,1
+weapon,3,Airborne,1,Handicraft,1
+weapon,3,Focus,3
+weapon,3,Focus,3,Fire Attack,1
+weapon,3,Focus,3,Thunder Attack,1
+weapon,3,Focus,3,Dragon Attack,1
+weapon,3,Focus,3,Ice Attack,1
+weapon,3,Focus,3,Handicraft,1
+weapon,3,Focus,3,Slugger,1
+weapon,3,Focus,3,Ballistics,1
+weapon,3,Focus,3,Water Attack,1
+armor,3,Foray,1
+weapon,3,Normal Shots,1
+weapon,3,Ice Attack,3
+weapon,3,Ice Attack,3,Tetrad Shot,1
+weapon,3,Ice Attack,3,Critical Element,1
+weapon,3,Ice Attack,3,Power Prolonger,1
+weapon,3,Ice Attack,3,Focus,1
+weapon,3,Ice Attack,3,Offensive Guard,1
+weapon,3,Ice Attack,3,Handicraft,1
+weapon,3,Ice Attack,3,Guard,1
+weapon,3,Ice Attack,3,Slugger,1
+weapon,3,Ice Attack,3,Opening Shot,1
+weapon,3,Ice Attack,3,Ballistics,1
+weapon,3,Ice Attack,3,Rapid Morph,1
+weapon,3,Ice Attack,3,Razor Sharp,1
+weapon,3,Ice Attack,3,Guard Up,1
+weapon,3,Punishing Draw,3
+weapon,3,Punishing Draw,3,Handicraft,1
+weapon,3,Punishing Draw,3,Guard,1
+weapon,3,Punishing Draw,3,Slugger,1
+weapon,3,Speed Sharpening,2,Attack Boost,1
+weapon,3,Speed Sharpening,2,Critical Draw,1
+weapon,3,Speed Sharpening,2,Critical Eye,1
+weapon,3,Speed Sharpening,2,Handicraft,1
+weapon,3,Speed Sharpening,2,Guard,1
+weapon,3,Speed Sharpening,2,Slugger,1
+weapon,3,Offensive Guard,3
+weapon,3,Offensive Guard,3,Fire Attack,1
+weapon,3,Offensive Guard,3,Thunder Attack,1
+weapon,3,Offensive Guard,3,Dragon Attack,1
+weapon,3,Offensive Guard,3,Ice Attack,1
+weapon,3,Offensive Guard,3,Handicraft,1
+weapon,3,Offensive Guard,3,Guard,1
+weapon,3,Offensive Guard,3,Water Attack,1
+weapon,3,Handicraft,3
+weapon,3,Guard,3
+weapon,3,Slugger,3
+weapon,3,Load Shells,2,Attack Boost,1
+weapon,3,Load Shells,2,Critical Draw,1
+weapon,3,Load Shells,2,Critical Eye,1
+weapon,3,Load Shells,2,Handicraft,1
+weapon,3,Load Shells,2,Guard,1
+weapon,3,Master's Touch,1
+weapon,3,Mind's Eye,3
+weapon,3,Opening Shot,3
+weapon,3,Opening Shot,3,Fire Attack,1
+weapon,3,Opening Shot,3,Thunder Attack,1
+weapon,3,Opening Shot,3,Dragon Attack,1
+weapon,3,Opening Shot,3,Ice Attack,1
+weapon,3,Opening Shot,3,Guard,1
+weapon,3,Opening Shot,3,Ballistics,1
+weapon,3,Opening Shot,3,Water Attack,1
+weapon,3,Para Functionality,1
+weapon,3,Paralysis Attack,3
+weapon,3,Piercing Shots,1
+weapon,3,Poison Duration Up,1,Attack Boost,1
+weapon,3,Poison Duration Up,1,Critical Draw,1
+weapon,3,Poison Duration Up,1,Critical Eye,1
+weapon,3,Poison Duration Up,1,Handicraft,1
+weapon,3,Poison Duration Up,1,Guard,1
+weapon,3,Poison Duration Up,1,Slugger,1
+weapon,3,Poison Duration Up,1,Ballistics,1
+weapon,3,Ballistics,3
+weapon,3,Rapid Morph,3
+weapon,3,Rapid Morph,3,Fire Attack,1
+weapon,3,Rapid Morph,3,Thunder Attack,1
+weapon,3,Rapid Morph,3,Dragon Attack,1
+weapon,3,Rapid Morph,3,Ice Attack,1
+weapon,3,Rapid Morph,3,Handicraft,1
+weapon,3,Rapid Morph,3,Guard,1
+weapon,3,Rapid Morph,3,Slugger,1
+weapon,3,Rapid Morph,3,Water Attack,1
+weapon,3,Razor Sharp,3,Slugger,1
+weapon,3,Razor Sharp,3
+weapon,3,Razor Sharp,3,Fire Attack,1
+weapon,3,Razor Sharp,3,Thunder Attack,1
+weapon,3,Razor Sharp,3,Dragon Attack,1
+weapon,3,Razor Sharp,3,Ice Attack,1
+weapon,3,Razor Sharp,3,Handicraft,1
+weapon,3,Razor Sharp,3,Guard,1
+weapon,3,Razor Sharp,3,Water Attack,1
+weapon,3,Rapid Fire Up,1
+weapon,3,Protective Polish,3
+weapon,3,Guard Up,3
+weapon,3,Guard Up,3,Fire Attack,1
+weapon,3,Guard Up,3,Thunder Attack,1
+weapon,3,Guard Up,3,Dragon Attack,1
+weapon,3,Guard Up,3,Ice Attack,1
+weapon,3,Guard Up,3,Handicraft,1
+weapon,3,Guard Up,3,Guard,1
+weapon,3,Guard Up,3,Water Attack,1
+weapon,3,Sleep Attack,3
+weapon,3,Sleep Functionality,1
+weapon,3,Horn Maestro,2,Attack Boost,1
+weapon,3,Horn Maestro,2,Critical Draw,1
+weapon,3,Horn Maestro,2,Critical Eye,1
+weapon,3,Horn Maestro,2,Handicraft,1
+weapon,3,Horn Maestro,2,Slugger,1
+weapon,3,Spread-Power Shots,1
+weapon,3,Water Attack,3
+weapon,3,Water Attack,3,Tetrad Shot,1
+weapon,3,Water Attack,3,Critical Element,1
+weapon,3,Water Attack,3,Power Prolonger,1
+weapon,3,Water Attack,3,Focus,1
+weapon,3,Water Attack,3,Offensive Guard,1
+weapon,3,Water Attack,3,Handicraft,1
+weapon,3,Water Attack,3,Guard,1
+weapon,3,Water Attack,3,Slugger,1
+weapon,3,Water Attack,3,Opening Shot,1
+weapon,3,Water Attack,3,Ballistics,1
+weapon,3,Water Attack,3,Rapid Morph,1
+weapon,3,Water Attack,3,Razor Sharp,1
+weapon,3,Water Attack,3,Guard Up,1
+armor,3,Weakness Exploit,1
+armor,3,Latent Power,1
+weapon,3,Poison Attack,3

@@ -1,0 +1,58 @@
+Blight Resistance,3,,,,,0,0,0,0,0,0
+Coalescence,3,,,,,0,0,0,0,0,0
+Flayer,3,,,,,0,0,0,0,0,0
+Burst,3,,,,,0,0,0,0,0,0
+Agitator,3,,,,,0,0,0,0,0,0
+Foray,3,,,,,0,0,0,0,0,0
+Weakness Exploit,3,,,,,0,0,0,0,0,0
+Geologist,3,,,,,0,0,0,0,0,0
+Recovery Speed,3,,,,,0,0,0,0,0,0
+Hunger Resistance,3,,,,,0,0,0,0,0,0
+Flinch Free,3,,,,,0,0,0,0,0,0
+Speed Eating,3,,,,,0,0,0,0,0,0
+Item Prolonger,3,,,,,0,0,0,0,0,0
+Botanist,4,,,,,0,0,0,0,0,0
+Recovery Up,3,,,,,0,0,0,0,0,0
+Fire Resistance,3,,,,,0,0,0,0,0,0
+Water Resistance,3,,,,,0,0,0,0,0,0
+Thunder Resistance,3,,,,,0,0,0,0,0,0
+Ice Resistance,3,,,,,0,0,0,0,0,0
+Dragon Resistance,3,,,,,0,0,0,0,0,0
+Blast Resistance,3,,,,,0,0,0,0,0,0
+Paralysis Resistance,3,,,,,0,0,0,0,0,0
+Sleep Resistance,3,,,,,0,0,0,0,0,0
+Stun Resistance,3,,,,,0,0,0,0,0,0
+Poison Resistance,3,,,,,0,0,0,0,0,0
+Divine Blessing,3,,,,,0,0,0,0,0,0
+Free Meal,3,,,,,0,0,0,0,0,0
+Bombardier,3,,,,,0,0,0,0,0,0
+Wide-Range,5,,,,,0,0,0,0,0,0
+Intimidator,3,,,,,0,0,0,0,0,0
+Tremor Resistance,3,,,,,0,0,0,0,0,0
+Windproof,3,,,,,0,0,0,0,0,0
+Survival Expert,3,,,,,0,0,0,0,0,0
+Stamina Surge,3,,,,,0,0,0,0,0,0
+Marathon Runner,3,,,,,0,0,0,0,0,0
+Evade Extender,3,,,,,0,0,0,0,0,0
+Quick Sheathe,3,,,,,0,0,0,0,0,0
+Bleeding Resistance,3,,,,,0,0,0,0,0,0
+Iron Skin,3,,,,,0,0,0,0,0,0
+Mushroomancer,3,,,,,0,0,0,0,0,0
+Earplugs,2,,,,,0,0,0,0,0,0
+Evade Window,4,,,,,0,0,0,0,0,0
+Antivirus,3,,,,,0,0,0,0,0,0
+Bind Resistance,3,,,,,0,0,0,0,0,0
+Ambush,3,,,,,0,0,0,0,0,0
+Defense Boost,5,,,,,0,0,0,0,0,0
+Counterstrike,3,,,,,0,0,0,0,0,0
+Tool Specialist,4,,,,,0,0,0,0,0,0
+Elemental Absorption,2,,,,,0,0,0,0,0,0
+Partbreaker,3,,,,,0,0,0,0,0,0
+Maximum Might,3,,,,,0,0,0,0,0,0
+Convert Element,2,,,,,0,0,0,0,0,0
+Constitution,5,,,,,0,0,0,0,0,0
+Latent Power,3,,,,,0,0,0,0,0,0
+Heroics,4,,,,,0,0,0,0,0,0
+Peak Performance,3,,,,,0,0,0,0,0,0
+Adrenaline Rush,3,,,,,0,0,0,0,0,0
+Resentment,3,,,,,0,0,0,0,0,0
